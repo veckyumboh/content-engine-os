@@ -1,0 +1,147 @@
+---
+name: ig-caption
+description: >-
+  Write the Instagram caption - the line that survives the "... more" cut, the
+  body, the single ask, the search terms and the three hashtags - and lint it
+  before it goes out. Use when the user says "write the caption", "caption this",
+  "what do I put in the description", has a reel or a carousel ready and needs
+  the text, or asks about hashtags.
+---
+
+# ig-caption
+
+## Codex project setup
+
+Run commands from the project root. Paths beginning with `.agents/` are relative
+ to that root; bundled JSON files are relative to this skill folder. Use a working
+ Python 3 interpreter: examples use `py -3 -X utf8` on Windows; `python -X utf8`
+ or `python3 -X utf8` also work. If the launcher reports no installation, locate
+ an installed interpreter and invoke its full path. Inspect scripts before first
+ execution. Do not install packages or download a runtime just to use this skill.
+ If Python is unavailable, offer a manual review and explicitly mark tool checks
+ as not run; never invent scores, timings, or a PASS result.
+
+Read `.agents/instagram/voice.md` when it contains a completed profile. If it is
+ missing or still a blank template, use examples supplied by the user or ask for
+ the missing voice details. Keep the user's language. The English lexicon and
+ English hook/CTA/pronoun rules are heuristics: for Indonesian or other languages,
+ review meaning and CTAs manually, report limitations, and do not translate text
+ or add invented numbers just to raise a score. Timing is a word-count estimate.
+ Use a measured speaking rate when available.
+
+Keep drafts and tool outputs in a task folder under the project root. Preserve
+ the input draft; write cleaned text to a separate output file. Never publish
+ or send content. Persistent voice, swipe, and log files belong only in
+ `.agents/instagram/`; do not write to global assistant configuration.
+
+One tool lives in this folder and it runs:
+
+```bash
+py -3 -X utf8 .agents/skills/ig-caption/caption.py caption.txt
+py -3 -X utf8 .agents/skills/ig-caption/caption.py caption.txt --keywords "client proposals,agency pricing"
+```
+
+It previews an approximate feed cut: the first 125 characters in a
+box, everything else behind the tap. Read that box before you read anything
+else you wrote.
+
+## First, decide which job this caption has
+
+This is the decision that ruins captions when it is skipped.
+
+**Job A: the video already hooked them.** A Reel carries its own hook in the
+first two seconds, spoken and on screen. The caption is not a second hook and
+competing with the video is how you lose both. Its job is the ask, the context
+that makes the ask make sense, and the words people search.
+
+**Job B: the caption is the content.** A photo, a single image, a carousel
+cover that opens a loop. Here line one is the hook and it works exactly like a
+Reel hook: concrete, short, and cut off at a cliff rather than mid-clause.
+
+Ask which one you are writing. If the user has a Reel with a strong hook,
+write A and say why.
+
+## The shape
+
+```
+Line 1      125 characters of visible space. Job A: the ask, plainly.
+            Job B: the hook.
+            Never a greeting, never a hashtag, never an emoji as the first
+            character.
+Body        short paragraphs, one line of white space between each. Two to six
+            of them. This is where the search terms live.
+The ask     one. Comment a keyword, save it, or DM. One.
+Hashtags    up to five, on their own line at the bottom, or none.
+```
+
+Limit is 2,200 characters and almost nothing needs 2,200. A caption that earns
+the tap and then delivers 600 characters beats one that delivers 1,800.
+
+The linter uses bundled defaults (2,200 characters, a 125-character preview, and five hashtags). Treat these as local checks, not live platform verification; confirm current rules if the task depends on them.
+
+## Hashtags, honestly
+
+Hashtags are not a reach lever any more, and the platform has now said so with
+a product change. **Instagram capped hashtags at five per post on 18 December
+2025**, down from thirty, telling creators that "using fewer (up to 5) more
+targeted hashtags, rather than many generic ones" performs better. Adam Mosseri
+had already said in February 2025 that hashtags do not work to increase reach
+and are a label, not a distribution lever.
+
+So: up to five, specific, as topic labels. If the user has a block of twenty
+saved in their notes app, that block is now dead weight and the linter will
+fail it.
+
+`#viral`, `#fyp`, `#explorepage`, `#foryou` describe nothing. Cut them.
+
+## Search terms matter more than hashtags now
+
+Instagram search reads the caption text. So the phrase the user wants to be
+found for goes in the caption as a phrase a human would type, in a sentence
+that reads normally. "Client proposals" as words in line three, not
+"#clientproposals" in a block at the bottom.
+
+Ask for two or three of those terms, then pass them to the linter:
+
+```bash
+py -3 -X utf8 .agents/skills/ig-caption/caption.py draft.txt --keywords "client proposals,agency pricing"
+```
+
+## Rules
+
+- **No link in the caption.** Captions are not clickable. A URL in the body is
+  dead text that says "I do not use this platform". Bio or DM.
+- **One ask.** Two asks is the same as none. `caption.py` counts them.
+- **The keyword ask needs a keyword people can type.** One word, no spaces, no
+  emoji, and say it out loud in the video too. `Comment CONTRACT` works.
+  `Comment "the contract guide"` does not.
+- **Write the first comment separately** if there is a link. Say so in the
+  receipt.
+- **Emoji as punctuation, not decoration.** The linter flags anything over
+  4 per 100 characters.
+- **Alt text is worth 20 seconds.** For carousels and photos, write it. It is
+  read by screen readers and by Instagram.
+
+## The loop
+
+1. Decide Job A or Job B and say which.
+2. Draft it.
+3. Read [ig-human](../ig-human/SKILL.md) and run its tools on it. Captions are short, so slop is louder here than
+   anywhere else in the pack.
+4. Run `caption.py` with the user's search terms. Fix every FAIL. Decide on
+   every WARN out loud rather than silently.
+5. Print the copy-ready block, then the receipt:
+
+```
+CAPTION READY
+job:        A - the reel carries the hook
+visible:    118 of 125 characters used before the cut
+ask:        one, comment CONTRACT
+hashtags:   3
+search:     "client proposals" in line 3, "agency pricing" in line 5
+linter:     READY
+```
+
+Nothing is posted. The user pastes it.
+
+CLI notes: exit code 1 from the text report can mean a low score or REVIEW/FIX, rather than an execution failure. Read the report. JSON modes in hookscore.py and detect.py return 0 even for low scores, so inspect their verdict fields. Errors or missing tools must be reported explicitly.
