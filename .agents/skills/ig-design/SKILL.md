@@ -63,11 +63,15 @@ overrides this series reference.
    Check legibility, clipping, text accuracy, slide order, and consistency with
    the supplied design. Fix visible defects before delivery.
 
-Keep generated files together in a task-specific folder under `tasks/`. Use
-stable, ordered names such as `slide-01.png`. Include a short text manifest with
-the platform, format, dimensions, slide order, template source, and any missing
-inputs or assumptions. This gives a later Telegram workflow predictable files
-to return without making this skill depend on Telegram.
+Save only the final exportable slide images (e.g. `slide-01.png`,
+`slide-02.png`, ...) in a content-specific folder under `hasil/` (e.g.
+`hasil/<nama-konten>/`) so the output folder stays clean and ready to upload.
+Keep working files — editable sources, textures, copy drafts, contact-sheet
+previews, and a short text manifest (`manifest.txt` with platform, format,
+dimensions, slide order, template source, and missing inputs or assumptions) —
+together in `tasks/<nama-konten>/`. This gives both manual posting and any later
+Telegram workflow predictable slide files without making this skill depend on
+Telegram.
 
 Return the preview and links to the exported files. Never claim that a design
 was rendered or checked if only copy or a plan was produced. Do not upload,

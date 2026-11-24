@@ -1,0 +1,450 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "durationSec": 35.808,
+  "wordCount": 88,
+  "text": "Bagaimana jika seumur hidup, lo memilih tidak menikah?\nAwalnya? Rasanya lega banget. Di usia dua puluh lima sampai empat puluh, waktu, tabungan, sampai arah karier seratus persen ada di tangan lo sendiri.\nTapi masuk usia lima puluh ke atas, ritmenya pelan-pelan berubah. Teman dekat mulai sibuk dengan keluarga masing-masing, jadi support system nggak datang otomatis.\nBukan berarti pasti kesepian. Cuma lo perlu jauh lebih sadar ngerawat lingkar dekat dan rencana hari tua sejak muda.\nSetiap jalan ada harganya. Tinggal pilih, versi hidup mana yang paling cocok buat lo.",
+  "words": [
+    {
+      "word": "Bagaimana",
+      "start": 0.098,
+      "end": 0.642
+    },
+    {
+      "word": "jika",
+      "start": 0.642,
+      "end": 0.85
+    },
+    {
+      "word": "seumur",
+      "start": 0.85,
+      "end": 1.117
+    },
+    {
+      "word": "hidup",
+      "start": 1.117,
+      "end": 1.591
+    },
+    {
+      "word": "lo",
+      "start": 1.834,
+      "end": 1.962
+    },
+    {
+      "word": "memilih",
+      "start": 1.962,
+      "end": 2.251
+    },
+    {
+      "word": "tidak",
+      "start": 2.251,
+      "end": 2.425
+    },
+    {
+      "word": "menikah",
+      "start": 2.425,
+      "end": 2.934
+    },
+    {
+      "word": "Awalnya",
+      "start": 3.707,
+      "end": 4.471
+    },
+    {
+      "word": "Rasanya",
+      "start": 5.247,
+      "end": 5.698
+    },
+    {
+      "word": "lega",
+      "start": 5.698,
+      "end": 5.895
+    },
+    {
+      "word": "banget",
+      "start": 5.895,
+      "end": 6.416
+    },
+    {
+      "word": "Di",
+      "start": 7.199,
+      "end": 7.315
+    },
+    {
+      "word": "usia",
+      "start": 7.315,
+      "end": 7.593
+    },
+    {
+      "word": "dua",
+      "start": 7.593,
+      "end": 7.731
+    },
+    {
+      "word": "puluh",
+      "start": 7.731,
+      "end": 7.893
+    },
+    {
+      "word": "lima",
+      "start": 7.894,
+      "end": 8.113
+    },
+    {
+      "word": "sampai",
+      "start": 8.113,
+      "end": 8.356
+    },
+    {
+      "word": "empat",
+      "start": 8.357,
+      "end": 8.565
+    },
+    {
+      "word": "puluh",
+      "start": 8.565,
+      "end": 9.005
+    },
+    {
+      "word": "waktu",
+      "start": 9.248,
+      "end": 9.792
+    },
+    {
+      "word": "tabungan",
+      "start": 10.035,
+      "end": 10.648
+    },
+    {
+      "word": "sampai",
+      "start": 10.914,
+      "end": 11.204
+    },
+    {
+      "word": "arah",
+      "start": 11.204,
+      "end": 11.377
+    },
+    {
+      "word": "karier",
+      "start": 11.377,
+      "end": 11.609
+    },
+    {
+      "word": "seratus",
+      "start": 11.609,
+      "end": 11.91
+    },
+    {
+      "word": "persen",
+      "start": 11.91,
+      "end": 12.245
+    },
+    {
+      "word": "ada",
+      "start": 12.245,
+      "end": 12.477
+    },
+    {
+      "word": "di",
+      "start": 12.477,
+      "end": 12.558
+    },
+    {
+      "word": "tangan",
+      "start": 12.558,
+      "end": 12.789
+    },
+    {
+      "word": "lo",
+      "start": 12.789,
+      "end": 12.859
+    },
+    {
+      "word": "sendiri",
+      "start": 12.859,
+      "end": 13.38
+    },
+    {
+      "word": "Tapi",
+      "start": 14.167,
+      "end": 14.387
+    },
+    {
+      "word": "masuk",
+      "start": 14.387,
+      "end": 14.618
+    },
+    {
+      "word": "usia",
+      "start": 14.618,
+      "end": 14.873
+    },
+    {
+      "word": "lima",
+      "start": 14.873,
+      "end": 15.046
+    },
+    {
+      "word": "puluh",
+      "start": 15.046,
+      "end": 15.22
+    },
+    {
+      "word": "ke",
+      "start": 15.22,
+      "end": 15.266
+    },
+    {
+      "word": "atas",
+      "start": 15.266,
+      "end": 15.752
+    },
+    {
+      "word": "ritmenya",
+      "start": 15.995,
+      "end": 16.389
+    },
+    {
+      "word": "pelan-pelan",
+      "start": 16.389,
+      "end": 16.748
+    },
+    {
+      "word": "berubah",
+      "start": 16.748,
+      "end": 17.257
+    },
+    {
+      "word": "Teman",
+      "start": 18.044,
+      "end": 18.275
+    },
+    {
+      "word": "dekat",
+      "start": 18.275,
+      "end": 18.472
+    },
+    {
+      "word": "mulai",
+      "start": 18.472,
+      "end": 18.623
+    },
+    {
+      "word": "sibuk",
+      "start": 18.623,
+      "end": 18.912
+    },
+    {
+      "word": "dengan",
+      "start": 18.912,
+      "end": 19.109
+    },
+    {
+      "word": "keluarga",
+      "start": 19.109,
+      "end": 19.433
+    },
+    {
+      "word": "masing-masing",
+      "start": 19.433,
+      "end": 20.116
+    },
+    {
+      "word": "jadi",
+      "start": 20.417,
+      "end": 20.671
+    },
+    {
+      "word": "support",
+      "start": 20.671,
+      "end": 20.949
+    },
+    {
+      "word": "system",
+      "start": 20.949,
+      "end": 21.273
+    },
+    {
+      "word": "nggak",
+      "start": 21.273,
+      "end": 21.412
+    },
+    {
+      "word": "datang",
+      "start": 21.412,
+      "end": 21.655
+    },
+    {
+      "word": "otomatis",
+      "start": 21.655,
+      "end": 22.315
+    },
+    {
+      "word": "Bukan",
+      "start": 23.093,
+      "end": 23.429
+    },
+    {
+      "word": "berarti",
+      "start": 23.429,
+      "end": 23.799
+    },
+    {
+      "word": "pasti",
+      "start": 23.799,
+      "end": 24.1
+    },
+    {
+      "word": "kesepian",
+      "start": 24.1,
+      "end": 24.76
+    },
+    {
+      "word": "Cuma",
+      "start": 25.534,
+      "end": 25.743
+    },
+    {
+      "word": "lo",
+      "start": 25.743,
+      "end": 25.835
+    },
+    {
+      "word": "perlu",
+      "start": 25.835,
+      "end": 26.067
+    },
+    {
+      "word": "jauh",
+      "start": 26.067,
+      "end": 26.368
+    },
+    {
+      "word": "lebih",
+      "start": 26.368,
+      "end": 26.518
+    },
+    {
+      "word": "sadar",
+      "start": 26.518,
+      "end": 26.761
+    },
+    {
+      "word": "ngerawat",
+      "start": 26.761,
+      "end": 27.039
+    },
+    {
+      "word": "lingkar",
+      "start": 27.039,
+      "end": 27.27
+    },
+    {
+      "word": "dekat",
+      "start": 27.27,
+      "end": 27.583
+    },
+    {
+      "word": "dan",
+      "start": 27.583,
+      "end": 27.745
+    },
+    {
+      "word": "rencana",
+      "start": 27.745,
+      "end": 28.046
+    },
+    {
+      "word": "hari",
+      "start": 28.046,
+      "end": 28.208
+    },
+    {
+      "word": "tua",
+      "start": 28.208,
+      "end": 28.428
+    },
+    {
+      "word": "sejak",
+      "start": 28.428,
+      "end": 28.717
+    },
+    {
+      "word": "muda",
+      "start": 28.717,
+      "end": 29.157
+    },
+    {
+      "word": "Setiap",
+      "start": 29.933,
+      "end": 30.338
+    },
+    {
+      "word": "jalan",
+      "start": 30.338,
+      "end": 30.651
+    },
+    {
+      "word": "ada",
+      "start": 30.651,
+      "end": 30.813
+    },
+    {
+      "word": "harganya",
+      "start": 30.813,
+      "end": 31.438
+    },
+    {
+      "word": "Tinggal",
+      "start": 32.212,
+      "end": 32.502
+    },
+    {
+      "word": "pilih",
+      "start": 32.502,
+      "end": 32.976
+    },
+    {
+      "word": "versi",
+      "start": 33.196,
+      "end": 33.497
+    },
+    {
+      "word": "hidup",
+      "start": 33.497,
+      "end": 33.706
+    },
+    {
+      "word": "mana",
+      "start": 33.706,
+      "end": 33.925
+    },
+    {
+      "word": "yang",
+      "start": 33.925,
+      "end": 34.053
+    },
+    {
+      "word": "paling",
+      "start": 34.053,
+      "end": 34.25
+    },
+    {
+      "word": "cocok",
+      "start": 34.25,
+      "end": 34.516
+    },
+    {
+      "word": "buat",
+      "start": 34.516,
+      "end": 34.724
+    },
+    {
+      "word": "lo",
+      "start": 34.724,
+      "end": 35.037
+    }
+  ]
+}

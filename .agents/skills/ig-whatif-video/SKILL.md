@@ -1,0 +1,89 @@
+---
+name: ig-whatif-video
+description: >-
+  Create automated 9:16 vertical motion-graphics Reels/TikTok videos for the
+  "What If" account using local Remotion, free Indonesian neural voiceover
+  (edge-tts), and the locked Pure Kinetic Type visual style. Use when asked to
+  make a What If video, motion Reel, or animated hypothetical explainer.
+---
+
+# ig-whatif-video
+
+Produce complete, voiced, 9:16 vertical MP4 videos (`1080 x 1920`, 30fps) for
+the **What If** (`@whatif`) account from a raw hypothetical idea (*"Bagaimana
+jika..."*) across any niche (kehidupan, asmara, kejadian alam, game, sains).
+
+## Source of Truth
+
+Always read `.agents/instagram/brands/what-if/style-guide.md` and respect its
+locked visual system before writing scenes:
+
+- **Primary style:** Direction C — Pure Kinetic Type (matte dark canvas with
+  subtle film grain, clean `@whatif` watermark header, zero rounded SaaS boxes,
+  `Fraunces` + `Instrument Serif` italic + `DM Sans`, giant focal numbers or
+  minimal vector motifs, hairline connectors, raw non-box kinetic subtitles).
+- **Optional scene variations:** Direction A (sharp Swiss editorial horizontal
+  rules) or Direction B (tilted analog paper slip + tape) only when the beat
+  specifically benefits from structured comparison or a direct quote.
+- **Anti-patterns (forbidden):** No fake story progress bars, no glowing neon
+  pill badges, no robotic `EP.01` / `NICHE:` tags, no rounded SaaS cards, and
+  no translucent rounded boxes behind subtitles.
+- **Cross-niche accents:** Pick the accent pair matching the episode's niche
+  from `style-guide.md` while keeping the matte dark canvas consistent.
+
+## Workflow
+
+1. **Draft a casual Indonesian script & VO (`20–45` seconds):**
+   - Conversational, curious, grounded Indonesian (*santai, nggak menggurui*).
+   - Break into 4–6 clear visual beats (Hook -> Sisi 1 / Fase 1 -> Twist / Sisi 2
+     -> Refleksi Penutup).
+   - Run `ig-human` (`humanize.py`) on the VO script when substantial copy is
+     written so zero AI slop or invisible characters remain.
+
+2. **Generate free Indonesian VO + exact word timestamps (0 API keys):**
+   ```bash
+   uv run --with edge-tts python3 video-engine/scripts/generate_vo.py \
+     --text-file tasks/<nama-konten>/vo-script.txt \
+     --voice id-ID-ArdiNeural \
+     --rate "+4%" \
+     --out-dir tasks/<nama-konten>
+   ```
+   - Voices: `id-ID-ArdiNeural` (male, friendly) or `id-ID-GadisNeural` (female,
+     friendly). If the user supplies their own audio file (e.g. Google AI Studio
+     TTS or manual recording), measure its duration with `ffprobe` and use it
+     directly instead.
+   - Outputs `vo.mp3` and `vo-timings.json` (word-level start/end seconds and
+     exact total audio duration).
+
+3. **Build synced Remotion composition in `video-engine/`:**
+   - Copy `vo.mp3` into `video-engine/public/episodes/<nama-konten>/vo.mp3` and
+     `vo-timings.json` into `video-engine/src/episodes/<nama-konten>.timings.json`
+     so the Remotion project stays portable across machines even without `tasks/`.
+   - Use `WhatIfShell` (`video-engine/src/components/WhatIfShell.tsx`) and, when
+     a character reaction fits the beat, the official mascot `ZineKid`
+     (`video-engine/src/components/ZineKid.tsx`).
+   - Author the episode composition (`1080 x 1920`, `30fps`, exact frame
+     count derived from `durationSec * 30 + 24` buffer frames).
+   - Drive scene transitions and word-by-word highlighted subtitles directly
+     from the timings JSON so audio and motion stay locked in sync.
+   - Keep visual elements inside Reels safe zones (top margin >= 120px, bottom
+     margin >= 270px).
+
+4. **Render final MP4 to `hasil/<nama-konten>/`:**
+   ```bash
+   cd video-engine && npx remotion render <CompositionId> \
+     ../hasil/<nama-konten>/video.mp4 \
+     --browser-executable=/usr/bin/google-chrome
+   ```
+   - Save **only** the final upload-ready `.mp4` inside `hasil/<nama-konten>/`.
+   - Keep working files (scripts, `vo.mp3`, `vo-timings.json`, keyframe checks,
+     `manifest.txt`) inside `tasks/<nama-konten>/`.
+
+5. **Visual & audio QA before delivery:**
+   - Verify rendered video streams (resolution `1080x1920`, video + audio stream,
+     duration) using `ffprobe`.
+   - Extract 4–6 keyframes across the timeline with `ffmpeg` into
+     `tasks/<nama-konten>/qa-frames/` and inspect them visually for clipping,
+     safe-zone overlap, font loading, and visual consistency with Direction C.
+   - Fix any visible defects and re-render before returning links. Do not upload
+     or publish unless separately requested.
