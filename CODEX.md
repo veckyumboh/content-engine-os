@@ -1,9 +1,10 @@
 # Skill Instagram untuk Codex
 
-Empat skill proyek tersedia di `.agents/skills/`: `ig-reel`, `ig-caption`,
-`ig-human`, dan `ig-design`. Folder `skills/`, `templates/`, `.claude-plugin/`,
-dan README asli dipertahankan. Helper Python dan JSON disalin tanpa perubahan;
-adaptasi ada pada instruksi skill. Sepuluh skill asli lainnya belum dipindahkan.
+Skill proyek tersedia di `.agents/skills/`: `ig-reel`, `ig-caption`,
+`ig-human`, `ig-viral`, `ig-design`, dan `ig-whatif-video`. Folder `skills/`,
+`templates/`, `.claude-plugin/`, dan README asli dipertahankan. Helper Python
+dan JSON disalin tanpa perubahan; adaptasi ada pada instruksi skill. Sembilan
+skill asli lainnya belum dipindahkan.
 
 Buka proyek ini di Codex. Jika skill belum muncul, mulai sesi baru pada proyek
 yang sama. Panggil dengan nama skill dalam prompt:
@@ -46,6 +47,7 @@ py -3 -X utf8 .agents/skills/ig-reel/beats.py script.txt --target 30
 py -3 -X utf8 .agents/skills/ig-caption/caption.py caption.txt --keywords "template proposal,proposal freelancer"
 py -3 -X utf8 .agents/skills/ig-human/humanize.py draft.txt -o clean.txt --report
 py -3 -X utf8 .agents/skills/ig-human/detect.py draft.txt clean.txt
+py -3 -X utf8 .agents/skills/ig-viral/swipe.py captured.tsv --out .agents/instagram/swipe.md
 ```
 
 Jika `py` mengatakan tidak ada Python, gunakan interpreter terpasang langsung.

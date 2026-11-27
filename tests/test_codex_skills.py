@@ -14,7 +14,7 @@ SKILLS = ROOT / '.agents' / 'skills'
 
 class CodexSkillsTests(unittest.TestCase):
     def test_skill_entrypoints_and_links(self):
-        for name in ('ig-reel', 'ig-caption', 'ig-human'):
+        for name in ('ig-reel', 'ig-caption', 'ig-human', 'ig-viral'):
             folder = SKILLS / name
             text = (folder / 'SKILL.md').read_text(encoding='utf-8')
             front = re.match(r'\A---\nname: ([a-z0-9-]+)\ndescription: >-\n((?:  .+\n)+)---\n', text)
@@ -104,6 +104,26 @@ class CodexSkillsTests(unittest.TestCase):
             self.assertGreater(rows[1]['checks']['FINGERPRINT']['score'], rows[0]['checks']['FINGERPRINT']['score'])
             report = self.cli('ig-human', 'detect.py', str(after), codes=(1,))
             self.assertIn('too short to judge', report.stdout)
+
+    def test_viral_swipe_ranking_and_output(self):
+        tsv = (
+            'account\tfollowers\tmedian\tviews\thook\n'
+            '@a\t10000\t2000\t80000\tnobody tells you your first 30 reels are supposed to flop\n'
+            '@b\t50000\t25000\t20000\tHey guys today I wanted to share my morning routine\n'
+        )
+        with tempfile.TemporaryDirectory() as directory:
+            out_md = Path(directory) / 'swipe.md'
+            data = json.loads(self.cli('ig-viral', 'swipe.py', '-', '--json',
+                '--out', str(out_md), text=tsv).stdout)
+            self.assertEqual(data['n'], 2)
+            self.assertEqual(data['baseline'], 'account median')
+            self.assertEqual(data['reels'][0]['account'], '@a')
+            self.assertEqual(data['reels'][0]['outlier'], 40.0)
+            self.assertIsNotNone(data['reels'][0]['formula_id'])
+            self.assertIsNotNone(data['reels'][0]['hook_score'])
+            self.assertTrue(out_md.is_file())
+            self.assertIn('# Swipe file', out_md.read_text(encoding='utf-8'))
+            self.cli('ig-viral', 'swipe.py', '-', text='', codes=(2,))
 
 
 if __name__ == '__main__':

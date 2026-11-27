@@ -60,7 +60,7 @@ py -3 -X utf8 .agents/skills/ig-reel/beats.py script.txt --target 30     # timed
 3. If the idea is thin, do not pad it. Ask one batched question: what happened,
    to whom, and what did it cost or return. A Reel needs one specific true
    thing. Get it before writing.
-4. If `.agents/instagram/swipe.md` exists, read it. This optional manually maintained file is the user's own evidence about which formulas are working in
+4. If `.agents/instagram/swipe.md` exists, read it. `$ig-viral` ([ig-viral](../ig-viral/SKILL.md)) writes that file as the user's own evidence about which formulas are working in
    their niche right now. It beats the defaults in this file.
 
 ## The shape
