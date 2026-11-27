@@ -21,18 +21,22 @@ Run commands from the project root. Paths beginning with `.agents/` are relative
  If Python is unavailable, offer a manual review and explicitly mark tool checks
  as not run; never invent scores, timings, or a PASS result.
 
-Read `.agents/instagram/voice.md` when it contains a completed profile. If it is
- missing or still a blank template, use examples supplied by the user or ask for
- the missing voice details. Keep the user's language. The English lexicon and
- English hook/CTA/pronoun rules are heuristics: for Indonesian or other languages,
- review meaning and CTAs manually, report limitations, and do not translate text
- or add invented numbers just to raise a score. Timing is a word-count estimate.
- Use a measured speaking rate when available.
+Read the active brand folder under `.agents/instagram/` (see
+[brand registry](../../instagram/README.md): `tugasin/`, `what-if/`, or
+`creactixa/<brand>/`) — specifically its `brand-context.md` and `voice.md`. If
+the user has not named a brand, ask first. If `voice.md` is missing or still a
+blank template, use examples supplied by the user or ask for the missing voice
+details. Keep the user's language. The English lexicon and English hook/CTA/pronoun
+rules are heuristics: for Indonesian or other languages, review meaning and CTAs
+manually, report limitations, and do not translate text or add invented numbers
+just to raise a score. Timing is a word-count estimate. Use a measured speaking
+rate when available.
 
-Keep drafts and tool outputs in a task folder under the project root. Preserve
- the input draft; write cleaned text to a separate output file. Never publish
- or send content. Persistent voice, swipe, and log files belong only in
- `.agents/instagram/`; do not write to global assistant configuration.
+Keep drafts and tool outputs in `tasks/<brand>/<slug>/` and place the final
+upload-ready `caption.txt` alongside the rendered assets in `hasil/<brand>/<slug>/`
+when requested. Never publish or send content. Persistent brand context, voice,
+swipe, and log files belong only in `.agents/instagram/<brand>/`; do not write
+to global assistant configuration.
 
 One tool lives in this folder and it runs:
 

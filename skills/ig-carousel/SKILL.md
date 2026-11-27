@@ -21,18 +21,22 @@ first execution. Do not install packages or download a runtime just to use this
 skill. If Python is unavailable, offer a manual review and explicitly mark tool
 checks as not run; never invent scores or a PASS result.
 
-Read `.agents/instagram/voice.md` when it contains a completed profile. If it is
-missing or still a blank template, use examples supplied by the user or ask for
-the missing voice details. Keep the user's language. The English lexicon and
-English hook/CTA rules in `hookscore.py` and `detect.py` are heuristics: for
-Indonesian or other languages, review meaning, swipe flow, and CTAs manually,
-report limitations, and do not translate text or add invented numbers just to
-raise a score.
+Read the active brand folder under `.agents/instagram/` (see
+[brand registry](../../instagram/README.md): `tugasin/`, `what-if/`, or
+`creactixa/<brand>/`) — specifically its `brand-context.md`, `voice.md`, and
+`swipe.md`. If the user has not named a brand, ask first before writing. If they
+upload a new brand context, automatically create `.agents/instagram/creactixa/<slug>/`
+from `creactixa/_template/`. If `voice.md` is missing or still a blank template,
+use examples supplied by the user or ask for the missing voice details. Keep the
+user's language. The English lexicon and English hook/CTA rules in `hookscore.py`
+and `detect.py` are heuristics: for Indonesian or other languages, review
+meaning, swipe flow, and CTAs manually, report limitations, and do not translate
+text or add invented numbers just to raise a score.
 
-Keep drafts and tool outputs in a task folder under `tasks/<nama-konten>/`.
-Preserve the input draft; write cleaned text to a separate output file. Never
-publish or send content. Persistent voice, swipe, and log files belong only in
-`.agents/instagram/`; do not write to global assistant configuration.
+Keep drafts and tool outputs in `tasks/<brand>/<slug>/`. Preserve the input
+draft; write cleaned text to a separate output file. Never publish or send
+content. Persistent brand context, voice, swipe, and log files belong only in
+`.agents/instagram/<brand>/`; do not write to global assistant configuration.
 
 ---
 

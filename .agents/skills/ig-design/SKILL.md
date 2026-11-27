@@ -27,16 +27,19 @@ from the request and available project files:
   logos, and illustrations supplied with it.
 - Exact text, facts, CTA, and any required handle or credit.
 
-Look for user-provided templates in `.agents/instagram/design-templates/` or
-in attachments named in the request. This directory is a convention, not a
-requirement. If no usable template is present, ask for one before claiming the
-output follows the user's design. You may still prepare copy and a layout plan
-while waiting. Read `.agents/instagram/voice.md` for brand language when useful;
-its unknown fields are not permission to invent facts.
+Look for the active brand's templates under `.agents/instagram/<brand>/design-templates/`
+(see [brand registry](../../instagram/README.md): `tugasin/`, `what-if/`, or
+`creactixa/<brand>/`) or in attachments named in the request. If the user has
+not named a brand, ask first. If they upload a new brand context or visual
+template for a new CREACTIXA client, automatically create
+`.agents/instagram/creactixa/<slug>/` from `creactixa/_template/`. If no usable
+template is present, ask for one before claiming the output follows the user's
+design. Read `<brand-dir>/brand-context.md` and `<brand-dir>/voice.md` when
+useful; unknown fields are not permission to invent facts.
 
-For the user's existing tutorial carousel series, read
-`.agents/instagram/design-templates/tutorial-style.md` and inspect its three
-referenced images. They are flattened examples, so produce an editable
+For the Tugasin tutorial carousel series, read
+`.agents/instagram/tugasin/design-templates/tutorial-style.md` and inspect its
+three referenced images. They are flattened examples, so produce an editable
 recreation when adapting them to new text. A newer user-supplied template
 overrides this series reference.
 
@@ -64,14 +67,11 @@ overrides this series reference.
    the supplied design. Fix visible defects before delivery.
 
 Save only the final exportable slide images (e.g. `slide-01.png`,
-`slide-02.png`, ...) in a content-specific folder under `hasil/` (e.g.
-`hasil/<nama-konten>/`) so the output folder stays clean and ready to upload.
-Keep working files — editable sources, textures, copy drafts, contact-sheet
-previews, and a short text manifest (`manifest.txt` with platform, format,
-dimensions, slide order, template source, and missing inputs or assumptions) —
-together in `tasks/<nama-konten>/`. This gives both manual posting and any later
-Telegram workflow predictable slide files without making this skill depend on
-Telegram.
+`slide-02.png`, ...) in a brand-scoped folder under `hasil/` (e.g.
+`hasil/<brand>/<nama-konten>/` or `hasil/creactixa/<klien>/<nama-konten>/`) so
+the output folder stays clean, local (gitignored), and ready to upload. Keep
+working files — editable sources, textures, copy drafts, contact-sheet previews,
+and `manifest.txt` — together in `tasks/<brand>/<nama-konten>/`.
 
 Return the preview and links to the exported files. Never claim that a design
 was rendered or checked if only copy or a plan was produced. Do not upload,

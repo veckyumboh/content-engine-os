@@ -25,12 +25,18 @@ download a runtime just to use this skill. If Python is unavailable, offer a
 manual review and explicitly mark tool checks as not run; never invent outlier
 multiples or hook scores.
 
-Keep raw TSV captures in a task folder under `tasks/`. Persistent swipe files
-belong in `.agents/instagram/swipe.md`; do not write to global assistant
-configuration. Keep the user's language when writing their adapted hook
-versions. Note that `hooks.json` pattern matching and `hookscore.py` scoring
-are tuned for English, so Indonesian or non-English hooks will often appear as
-`unclassified` and should be classified and reviewed manually.
+Keep raw TSV captures in a task folder under `tasks/<brand>/`. Persistent swipe
+files belong in the active brand folder under `.agents/instagram/` (see
+[brand registry](../../instagram/README.md): `tugasin/swipe.md`, `what-if/swipe.md`,
+or `creactixa/<brand>/swipe.md`); never mix two brands into one swipe file and
+do not write to global assistant configuration. If the user has not named a
+brand, ask which brand this research belongs to. If they share a new brand
+context (especially for CREACTIXA), automatically create
+`.agents/instagram/creactixa/<slug>/` from `creactixa/_template/` first. Keep
+the user's language when writing their adapted hook versions. Note that
+`hooks.json` pattern matching and `hookscore.py` scoring are tuned for English,
+so Indonesian or non-English hooks will often appear as `unclassified` and
+should be classified and reviewed manually.
 
 The research skill. Everything else in this pack writes; this one goes and
 looks. Run it monthly, not daily. Formulas last a season.

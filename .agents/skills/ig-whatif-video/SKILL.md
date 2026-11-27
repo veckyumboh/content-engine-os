@@ -15,7 +15,7 @@ jika..."*) across any niche (kehidupan, asmara, kejadian alam, game, sains).
 
 ## Source of Truth
 
-Always read `.agents/instagram/brands/what-if/style-guide.md` and respect its
+Always read `.agents/instagram/what-if/style-guide.md` and respect its
 locked visual system before writing scenes:
 
 - **Primary style:** Direction C — Pure Kinetic Type (matte dark canvas with
@@ -69,15 +69,16 @@ locked visual system before writing scenes:
    - Keep visual elements inside Reels safe zones (top margin >= 120px, bottom
      margin >= 270px).
 
-4. **Render final MP4 to `hasil/<nama-konten>/`:**
+4. **Render final MP4 to `hasil/what-if/<nama-konten>/`:**
    ```bash
    cd video-engine && npx remotion render <CompositionId> \
-     ../hasil/<nama-konten>/video.mp4 \
+     ../hasil/what-if/<nama-konten>/video.mp4 \
      --browser-executable=/usr/bin/google-chrome
    ```
-   - Save **only** the final upload-ready `.mp4` inside `hasil/<nama-konten>/`.
+   - Save **only** the final upload-ready `.mp4` inside `hasil/what-if/<nama-konten>/`
+     (`hasil/` is gitignored and stays local).
    - Keep working files (scripts, `vo.mp3`, `vo-timings.json`, keyframe checks,
-     `manifest.txt`) inside `tasks/<nama-konten>/`.
+     `manifest.txt`) inside `tasks/what-if/<nama-konten>/`.
 
 5. **Visual & audio QA before delivery:**
    - Verify rendered video streams (resolution `1080x1920`, video + audio stream,

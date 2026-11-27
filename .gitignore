@@ -4,6 +4,7 @@ __pycache__/
 .venv/
 *.tmp
 tasks/
+hasil/
 node_modules/
 video-engine/out/
 video-engine/.remotion/
