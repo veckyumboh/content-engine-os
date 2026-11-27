@@ -1,0 +1,610 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz",
+  "durationSec": 49.248,
+  "wordCount": 120,
+  "text": "Bagaimana jika besok pagi lo bangun, dan saldo rekening lo tiba-tiba jadi seratus miliar?\n\nMinggu pertama, rasanya pasti kayak mimpi. Semua cicilan lunas dalam hitungan menit. Lo bisa resign hari itu juga, dan nggak perlu lagi lihat harga waktu pesan makan.\n\nTapi masuk bulan keenam, situasinya mulai berubah. Teman lama mendadak muncul bawa proposal. Keluarga mulai punya ekspektasi baru. Dan yang paling bikin capek, lo jadi curiga siapa yang benar-benar tulus sama lo.\n\nMakanya, banyak pemenang lotre justru bangkrut dalam lima tahun. Bukan karena uangnya kurang, tapi kebiasaan lama nggak siap menghadapi uang sebanyak itu.\n\nUang nggak bikin semua masalah hilang. Ia cuma memperbesar siapa lo sebenarnya. Kalau besok lo dapat seratus miliar, hal pertama apa yang bakal lo lakuin?",
+  "words": [
+    {
+      "word": "Bagaimana",
+      "start": 0.099,
+      "end": 0.616
+    },
+    {
+      "word": "jika",
+      "start": 0.616,
+      "end": 0.82
+    },
+    {
+      "word": "besok",
+      "start": 0.82,
+      "end": 1.073
+    },
+    {
+      "word": "pagi",
+      "start": 1.073,
+      "end": 1.265
+    },
+    {
+      "word": "lo",
+      "start": 1.265,
+      "end": 1.349
+    },
+    {
+      "word": "bangun",
+      "start": 1.349,
+      "end": 1.866
+    },
+    {
+      "word": "dan",
+      "start": 2.142,
+      "end": 2.347
+    },
+    {
+      "word": "saldo",
+      "start": 2.347,
+      "end": 2.611
+    },
+    {
+      "word": "rekening",
+      "start": 2.611,
+      "end": 2.936
+    },
+    {
+      "word": "lo",
+      "start": 2.936,
+      "end": 3.032
+    },
+    {
+      "word": "tiba-tiba",
+      "start": 3.032,
+      "end": 3.537
+    },
+    {
+      "word": "jadi",
+      "start": 3.537,
+      "end": 3.729
+    },
+    {
+      "word": "seratus",
+      "start": 3.729,
+      "end": 4.053
+    },
+    {
+      "word": "miliar",
+      "start": 4.053,
+      "end": 4.558
+    },
+    {
+      "word": "Minggu",
+      "start": 5.362,
+      "end": 5.638
+    },
+    {
+      "word": "pertama",
+      "start": 5.638,
+      "end": 6.251
+    },
+    {
+      "word": "rasanya",
+      "start": 6.515,
+      "end": 6.924
+    },
+    {
+      "word": "pasti",
+      "start": 6.924,
+      "end": 7.224
+    },
+    {
+      "word": "kayak",
+      "start": 7.224,
+      "end": 7.453
+    },
+    {
+      "word": "mimpi",
+      "start": 7.453,
+      "end": 7.958
+    },
+    {
+      "word": "Semua",
+      "start": 8.763,
+      "end": 9.112
+    },
+    {
+      "word": "cicilan",
+      "start": 9.112,
+      "end": 9.46
+    },
+    {
+      "word": "lunas",
+      "start": 9.46,
+      "end": 9.845
+    },
+    {
+      "word": "dalam",
+      "start": 9.845,
+      "end": 10.049
+    },
+    {
+      "word": "hitungan",
+      "start": 10.049,
+      "end": 10.386
+    },
+    {
+      "word": "menit",
+      "start": 10.386,
+      "end": 10.842
+    },
+    {
+      "word": "Lo",
+      "start": 11.659,
+      "end": 11.803
+    },
+    {
+      "word": "bisa",
+      "start": 11.803,
+      "end": 12.019
+    },
+    {
+      "word": "resign",
+      "start": 12.019,
+      "end": 12.308
+    },
+    {
+      "word": "hari",
+      "start": 12.308,
+      "end": 12.44
+    },
+    {
+      "word": "itu",
+      "start": 12.44,
+      "end": 12.596
+    },
+    {
+      "word": "juga",
+      "start": 12.596,
+      "end": 13.101
+    },
+    {
+      "word": "dan",
+      "start": 13.377,
+      "end": 13.558
+    },
+    {
+      "word": "nggak",
+      "start": 13.558,
+      "end": 13.702
+    },
+    {
+      "word": "perlu",
+      "start": 13.702,
+      "end": 13.87
+    },
+    {
+      "word": "lagi",
+      "start": 13.87,
+      "end": 14.123
+    },
+    {
+      "word": "lihat",
+      "start": 14.123,
+      "end": 14.339
+    },
+    {
+      "word": "harga",
+      "start": 14.339,
+      "end": 14.603
+    },
+    {
+      "word": "waktu",
+      "start": 14.603,
+      "end": 14.856
+    },
+    {
+      "word": "pesan",
+      "start": 14.856,
+      "end": 15.096
+    },
+    {
+      "word": "makan",
+      "start": 15.096,
+      "end": 15.565
+    },
+    {
+      "word": "Tapi",
+      "start": 16.371,
+      "end": 16.636
+    },
+    {
+      "word": "masuk",
+      "start": 16.636,
+      "end": 16.876
+    },
+    {
+      "word": "bulan",
+      "start": 16.876,
+      "end": 17.104
+    },
+    {
+      "word": "keenam",
+      "start": 17.104,
+      "end": 17.633
+    },
+    {
+      "word": "situasinya",
+      "start": 17.886,
+      "end": 18.487
+    },
+    {
+      "word": "mulai",
+      "start": 18.487,
+      "end": 18.715
+    },
+    {
+      "word": "berubah",
+      "start": 18.715,
+      "end": 19.256
+    },
+    {
+      "word": "Teman",
+      "start": 20.061,
+      "end": 20.325
+    },
+    {
+      "word": "lama",
+      "start": 20.326,
+      "end": 20.578
+    },
+    {
+      "word": "mendadak",
+      "start": 20.578,
+      "end": 20.902
+    },
+    {
+      "word": "muncul",
+      "start": 20.902,
+      "end": 21.227
+    },
+    {
+      "word": "bawa",
+      "start": 21.227,
+      "end": 21.431
+    },
+    {
+      "word": "proposal",
+      "start": 21.431,
+      "end": 22.092
+    },
+    {
+      "word": "Keluarga",
+      "start": 22.898,
+      "end": 23.343
+    },
+    {
+      "word": "mulai",
+      "start": 23.343,
+      "end": 23.571
+    },
+    {
+      "word": "punya",
+      "start": 23.571,
+      "end": 23.812
+    },
+    {
+      "word": "ekspektasi",
+      "start": 23.812,
+      "end": 24.352
+    },
+    {
+      "word": "baru",
+      "start": 24.352,
+      "end": 24.809
+    },
+    {
+      "word": "Dan",
+      "start": 25.614,
+      "end": 25.842
+    },
+    {
+      "word": "yang",
+      "start": 25.842,
+      "end": 25.962
+    },
+    {
+      "word": "paling",
+      "start": 25.962,
+      "end": 26.167
+    },
+    {
+      "word": "bikin",
+      "start": 26.167,
+      "end": 26.371
+    },
+    {
+      "word": "capek",
+      "start": 26.371,
+      "end": 26.84
+    },
+    {
+      "word": "lo",
+      "start": 27.116,
+      "end": 27.273
+    },
+    {
+      "word": "jadi",
+      "start": 27.273,
+      "end": 27.465
+    },
+    {
+      "word": "curiga",
+      "start": 27.465,
+      "end": 27.813
+    },
+    {
+      "word": "siapa",
+      "start": 27.813,
+      "end": 28.09
+    },
+    {
+      "word": "yang",
+      "start": 28.09,
+      "end": 28.222
+    },
+    {
+      "word": "benar-benar",
+      "start": 28.222,
+      "end": 28.667
+    },
+    {
+      "word": "tulus",
+      "start": 28.667,
+      "end": 28.883
+    },
+    {
+      "word": "sama",
+      "start": 28.883,
+      "end": 29.099
+    },
+    {
+      "word": "lo",
+      "start": 29.099,
+      "end": 29.412
+    },
+    {
+      "word": "Makanya",
+      "start": 30.217,
+      "end": 30.89
+    },
+    {
+      "word": "banyak",
+      "start": 31.179,
+      "end": 31.479
+    },
+    {
+      "word": "pemenang",
+      "start": 31.479,
+      "end": 31.744
+    },
+    {
+      "word": "lotre",
+      "start": 31.744,
+      "end": 31.996
+    },
+    {
+      "word": "justru",
+      "start": 31.996,
+      "end": 32.321
+    },
+    {
+      "word": "bangkrut",
+      "start": 32.321,
+      "end": 32.717
+    },
+    {
+      "word": "dalam",
+      "start": 32.717,
+      "end": 32.946
+    },
+    {
+      "word": "lima",
+      "start": 32.946,
+      "end": 33.114
+    },
+    {
+      "word": "tahun",
+      "start": 33.114,
+      "end": 33.631
+    },
+    {
+      "word": "Bukan",
+      "start": 34.436,
+      "end": 34.761
+    },
+    {
+      "word": "karena",
+      "start": 34.761,
+      "end": 34.977
+    },
+    {
+      "word": "uangnya",
+      "start": 34.977,
+      "end": 35.265
+    },
+    {
+      "word": "kurang",
+      "start": 35.265,
+      "end": 35.722
+    },
+    {
+      "word": "tapi",
+      "start": 36.023,
+      "end": 36.263
+    },
+    {
+      "word": "kebiasaan",
+      "start": 36.263,
+      "end": 36.732
+    },
+    {
+      "word": "lama",
+      "start": 36.732,
+      "end": 36.948
+    },
+    {
+      "word": "nggak",
+      "start": 36.948,
+      "end": 37.104
+    },
+    {
+      "word": "siap",
+      "start": 37.104,
+      "end": 37.333
+    },
+    {
+      "word": "menghadapi",
+      "start": 37.333,
+      "end": 37.753
+    },
+    {
+      "word": "uang",
+      "start": 37.753,
+      "end": 37.958
+    },
+    {
+      "word": "sebanyak",
+      "start": 37.958,
+      "end": 38.294
+    },
+    {
+      "word": "itu",
+      "start": 38.294,
+      "end": 38.715
+    },
+    {
+      "word": "Uang",
+      "start": 39.52,
+      "end": 39.749
+    },
+    {
+      "word": "nggak",
+      "start": 39.749,
+      "end": 39.893
+    },
+    {
+      "word": "bikin",
+      "start": 39.893,
+      "end": 40.157
+    },
+    {
+      "word": "semua",
+      "start": 40.157,
+      "end": 40.434
+    },
+    {
+      "word": "masalah",
+      "start": 40.434,
+      "end": 40.758
+    },
+    {
+      "word": "hilang",
+      "start": 40.758,
+      "end": 41.239
+    },
+    {
+      "word": "Ia",
+      "start": 42.044,
+      "end": 42.249
+    },
+    {
+      "word": "cuma",
+      "start": 42.249,
+      "end": 42.465
+    },
+    {
+      "word": "memperbesar",
+      "start": 42.465,
+      "end": 42.982
+    },
+    {
+      "word": "siapa",
+      "start": 42.982,
+      "end": 43.306
+    },
+    {
+      "word": "lo",
+      "start": 43.306,
+      "end": 43.402
+    },
+    {
+      "word": "sebenarnya",
+      "start": 43.402,
+      "end": 44.136
+    },
+    {
+      "word": "Kalau",
+      "start": 44.952,
+      "end": 45.156
+    },
+    {
+      "word": "besok",
+      "start": 45.156,
+      "end": 45.469
+    },
+    {
+      "word": "lo",
+      "start": 45.469,
+      "end": 45.577
+    },
+    {
+      "word": "dapat",
+      "start": 45.577,
+      "end": 45.805
+    },
+    {
+      "word": "seratus",
+      "start": 45.805,
+      "end": 46.13
+    },
+    {
+      "word": "miliar",
+      "start": 46.13,
+      "end": 46.647
+    },
+    {
+      "word": "hal",
+      "start": 46.911,
+      "end": 47.079
+    },
+    {
+      "word": "pertama",
+      "start": 47.079,
+      "end": 47.368
+    },
+    {
+      "word": "apa",
+      "start": 47.368,
+      "end": 47.548
+    },
+    {
+      "word": "yang",
+      "start": 47.548,
+      "end": 47.656
+    },
+    {
+      "word": "bakal",
+      "start": 47.656,
+      "end": 47.873
+    },
+    {
+      "word": "lo",
+      "start": 47.873,
+      "end": 47.945
+    },
+    {
+      "word": "lakuin",
+      "start": 47.945,
+      "end": 48.437
+    }
+  ]
+}
