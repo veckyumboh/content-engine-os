@@ -9,9 +9,16 @@ Semua konteks brand dipisahkan ke 3 payung utama agar riset (`swipe.md`), gaya b
 2. **`what-if/`** — Akun konten hipotetis (`@whatif`): video 9:16 *Pure Kinetic Type* + maskot `ZineKid` (Remotion).
    - `brand-context.md`, `style-guide.md`, `character-references/`, `style-references/`, `log.md`
 3. **`creactixa/`** — Payung agensi/kantor berisi 1 rak utama semua brand context klien + sub-folder riset/aset per klien:
-   - **`creactixa/brand-context/`** — **Taruh semua file brand context klien di sini** (`wateral-amdk.md`, `imas-isp.md`, `_template.md`, atau file `.md`/`.txt`/`.pdf` klien baru).
-   - `creactixa/wateral-amdk/` — `@wateral.amdk` (`swipe.md`, `voice.md`, `log.md`)
-   - `creactixa/imas-isp/` — `@imas.indonesia` (`swipe.md`, `voice.md`, `log.md`)
+   - **`creactixa/brand-context/`** — **Taruh semua file brand context klien di sini:**
+     - `AINET_IMAS.md` *(riset di `creactixa/imas-isp/swipe.md`)*
+     - `WATERAL.md` *(riset di `creactixa/wateral-amdk/swipe.md`)*
+     - `APOTEK_SUMBER_AGUNG.md`
+     - `GLOBAL_KOMPUTER.md`
+     - `LPK_KANPEKI.md`
+     - `SEIKA.md`
+     - `_template.md` *(template untuk klien baru)*
+   - `creactixa/wateral-amdk/` — `@wateral.amdk` (`swipe.md`)
+   - `creactixa/imas-isp/` — `@imas.indonesia` (`swipe.md`)
    - `creactixa/_template/` — Template standar folder riset/suara untuk klien baru
 
 ## Aturan Wajib untuk Semua Skill (`ig-*`)
