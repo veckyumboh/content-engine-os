@@ -42,12 +42,13 @@ Kanvas tetap gelap matte & konsisten, hanya warna aksen yang menyesuaikan topik:
 
 ---
 
-## 5. Karakter / Maskot Resmi (Locked Mascot)
-**Deadpan Zine Kid** (`character-references/char-01-zinekid.png`)
+## 5. Karakter & Ilustrasi Hybrid (Locked Mascot + Editorial Zine Scenes)
+**Deadpan Zine Kid** (`character-references/char-01-zinekid.png`) + **Scene Illustrations** (`SceneIllustration.tsx`)
 
-- **Identitas Visual:** Sketsa tinta mentah (*raw ink zine*), mata sayu *deadpan* berkantung tipis, rambut *fringe* indie agak berantakan, *boxy hoodie* oversized, tali *totebag* selempang, *earphone* kabel berwarna aksen, dan tanda tanya `?` miring melayang.
-- **Komponen Animasi Remotion:** `video-engine/src/components/ZineKid.tsx` — mendukung mood `deadpan`, `shocked`, `thinking`, simbol `?` / `!` / `none`, kedipan mata otomatis, dan *breathing* halus.
-- **Penggunaan:** Dipakai sebagai karakter pendamping pada hook, reaksi plot twist, atau penutup agar akun `@whatif` punya ciri khas *kalcer & edgy* yang langsung dikenali tanpa terlihat seperti avatar AI generik.
+- **Identitas Karakter (`ZineKid.tsx`):** Sketsa tinta mentah (*raw ink zine*), mata sayu *deadpan* berkantung tipis, rambut *fringe* indie agak berantakan, *boxy hoodie* oversized, tali *totebag* selempang, *earphone* kabel berwarna aksen, dan tanda tanya `?` miring melayang. Dipakai di **Hook** & **Penutup** sebagai identitas akun `@whatif`.
+- **Ilustrasi Adegan Scene Tengah (`SceneIllustration.tsx`):** Untuk beat cerita/twist/fakta agar video tidak penuh tulisan saja, generate 2–4 ilustrasi adegan khusus (4:3) dengan gaya terkunci:
+  - Kanvas solid flat matte off-black `#0d0e11`, garis tinta off-white `#f4f1ea` bergaya *raw ink indie zine*, **1 warna aksen saja** sesuai palet niche/beat (misal Soft Lime `#d9f99d` atau Soft Coral `#fca5a5`), margin gelap luas, **nol teks/angka/bingkai**, flat 2D (bukan 3D/fotorealistik/neon).
+  - Dirender lewat `SceneIllustration` (radial vignette mask + `mixBlendMode: 'lighten'` + *zoom/float* halus) supaya menyatu tanpa kotak di atas kanvas `#0d0e11`.
 
 ---
 

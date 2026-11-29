@@ -56,13 +56,18 @@ locked visual system before writing scenes:
    - Outputs `vo.mp3` and `vo-timings.json` (word-level start/end seconds and
      exact total audio duration).
 
-3. **Build synced Remotion composition in `video-engine/`:**
+3. **Build synced Remotion composition in `video-engine/` (Hybrid Visuals):**
    - Copy `vo.mp3` into `video-engine/public/episodes/<nama-konten>/vo.mp3` and
      `vo-timings.json` into `video-engine/src/episodes/<nama-konten>.timings.json`
      so the Remotion project stays portable across machines even without `tasks/`.
-   - Use `WhatIfShell` (`video-engine/src/components/WhatIfShell.tsx`) and, when
-     a character reaction fits the beat, the official mascot `ZineKid`
-     (`video-engine/src/components/ZineKid.tsx`).
+   - **Hybrid Character + Scene Illustrations:** Use `WhatIfShell`
+     (`video-engine/src/components/WhatIfShell.tsx`), the official mascot
+     `ZineKid` (`video-engine/src/components/ZineKid.tsx`) on Hook & Closing,
+     and generate 2–4 custom **raw ink zine** scene illustrations (`scene-02.jpg`,
+     `scene-03.jpg`, ...) via `image-generator` (following the locked `#0d0e11`
+     matte off-black + `#f4f1ea` ink + single accent color prompt in
+     `style-guide.md`), rendered cleanly with `SceneIllustration`
+     (`video-engine/src/components/SceneIllustration.tsx`) on story/twist beats.
    - Author the episode composition (`1080 x 1920`, `30fps`, exact frame
      count derived from `durationSec * 30 + 24` buffer frames).
    - Drive scene transitions and word-by-word highlighted subtitles directly

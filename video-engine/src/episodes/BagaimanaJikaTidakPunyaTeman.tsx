@@ -9,6 +9,7 @@ import {
 } from 'remotion';
 import { WhatIfShell, WordTiming } from '../components/WhatIfShell';
 import { ZineKid } from '../components/ZineKid';
+import { SceneIllustration } from '../components/SceneIllustration';
 import voData from './bagaimana-jika-tidak-punya-teman.timings.json';
 
 export const EPISODE_FPS = 30;
@@ -192,7 +193,7 @@ export const BagaimanaJikaTidakPunyaTeman: React.FC = () => {
             style={{
               fontFamily: "'Instrument Serif', serif",
               fontStyle: 'italic',
-              fontSize: 170,
+              fontSize: 138,
               lineHeight: 0.9,
               color: LIME,
               ...fadeSlide(frame, fps, 3.4, 34),
@@ -201,17 +202,13 @@ export const BagaimanaJikaTidakPunyaTeman: React.FC = () => {
             Bulan 01
           </div>
 
-          <div
-            style={{
-              fontFamily: "'DM Sans', sans-serif",
-              fontSize: 38,
-              fontWeight: 700,
-              color: '#ffffff',
-              ...fadeSlide(frame, fps, 4.55, 22),
-            }}
-          >
-            Rasanya damai banget
-          </div>
+          <SceneIllustration
+            src={staticFile('episodes/bagaimana-jika-tidak-punya-teman/scene-02.jpg')}
+            startSec={3.55}
+            width={540}
+            height={360}
+            motion="zoom-in"
+          />
 
           <div
             style={{
@@ -219,16 +216,16 @@ export const BagaimanaJikaTidakPunyaTeman: React.FC = () => {
               maxWidth: 740,
               borderTop: '1.5px solid rgba(217, 249, 157, 0.28)',
               borderBottom: '1.5px solid rgba(217, 249, 157, 0.28)',
-              marginTop: 18,
+              marginTop: 4,
               textAlign: 'left',
             }}
           >
             <div
               style={{
                 display: 'grid',
-                gridTemplateColumns: '100px 1fr',
+                gridTemplateColumns: '88px 1fr',
                 alignItems: 'baseline',
-                padding: '24px 8px',
+                padding: '16px 8px',
                 borderBottom: '1px solid rgba(247, 247, 244, 0.12)',
                 ...fadeSlide(frame, fps, 6.25, 18),
               }}
@@ -237,13 +234,13 @@ export const BagaimanaJikaTidakPunyaTeman: React.FC = () => {
                 style={{
                   fontFamily: "'Instrument Serif', serif",
                   fontStyle: 'italic',
-                  fontSize: 48,
+                  fontSize: 42,
                   color: LIME,
                 }}
               >
                 01
               </span>
-              <span style={{ fontSize: 34, fontWeight: 700, color: '#ffffff' }}>
+              <span style={{ fontSize: 32, fontWeight: 700, color: '#ffffff' }}>
                 Nol drama sosial
               </span>
             </div>
@@ -251,9 +248,9 @@ export const BagaimanaJikaTidakPunyaTeman: React.FC = () => {
             <div
               style={{
                 display: 'grid',
-                gridTemplateColumns: '100px 1fr',
+                gridTemplateColumns: '88px 1fr',
                 alignItems: 'baseline',
-                padding: '24px 8px',
+                padding: '16px 8px',
                 borderBottom: '1px solid rgba(247, 247, 244, 0.12)',
                 ...fadeSlide(frame, fps, 7.52, 18),
               }}
@@ -262,13 +259,13 @@ export const BagaimanaJikaTidakPunyaTeman: React.FC = () => {
                 style={{
                   fontFamily: "'Instrument Serif', serif",
                   fontStyle: 'italic',
-                  fontSize: 48,
+                  fontSize: 42,
                   color: LIME,
                 }}
               >
                 02
               </span>
-              <span style={{ fontSize: 34, fontWeight: 700, color: '#ffffff' }}>
+              <span style={{ fontSize: 32, fontWeight: 700, color: '#ffffff' }}>
                 Nggak ada ajakan terpaksa
               </span>
             </div>
@@ -276,9 +273,9 @@ export const BagaimanaJikaTidakPunyaTeman: React.FC = () => {
             <div
               style={{
                 display: 'grid',
-                gridTemplateColumns: '100px 1fr',
+                gridTemplateColumns: '88px 1fr',
                 alignItems: 'baseline',
-                padding: '24px 8px',
+                padding: '16px 8px',
                 ...fadeSlide(frame, fps, 9.5, 18),
               }}
             >
@@ -286,13 +283,13 @@ export const BagaimanaJikaTidakPunyaTeman: React.FC = () => {
                 style={{
                   fontFamily: "'Instrument Serif', serif",
                   fontStyle: 'italic',
-                  fontSize: 48,
+                  fontSize: 42,
                   color: LIME,
                 }}
               >
                 03
               </span>
-              <span style={{ fontSize: 34, fontWeight: 700, color: '#ffffff' }}>
+              <span style={{ fontSize: 32, fontWeight: 700, color: '#ffffff' }}>
                 Waktu utuh buat diri sendiri
               </span>
             </div>
@@ -343,7 +340,7 @@ export const BagaimanaJikaTidakPunyaTeman: React.FC = () => {
             style={{
               fontFamily: "'Instrument Serif', serif",
               fontStyle: 'italic',
-              fontSize: 174,
+              fontSize: 148,
               lineHeight: 0.88,
               color: CORAL,
               ...fadeSlide(frame, fps, 12.15, 32),
@@ -352,67 +349,21 @@ export const BagaimanaJikaTidakPunyaTeman: React.FC = () => {
             1 Tahun+
           </div>
 
-          <div
-            style={{
-              fontFamily: "'DM Sans', sans-serif",
-              fontSize: 38,
-              fontWeight: 700,
-              color: '#ffffff',
-              marginTop: 4,
-              ...fadeSlide(frame, fps, 13.15, 20),
-            }}
-          >
-            Otak mulai bereaksi aneh
-          </div>
-
-          {/* Minimalist SVG: solitary node with pulsing internal echo rings */}
-          <svg
-            width="380"
-            height="160"
-            viewBox="0 0 380 160"
-            style={{
-              marginTop: 10,
-              opacity: interpolate(t, [15.0, 15.6], [0, 1], {
-                extrapolateLeft: 'clamp',
-                extrapolateRight: 'clamp',
-              }),
-            }}
-          >
-            <circle cx="190" cy="80" r="10" fill={CORAL} />
-            <circle
-              cx="190"
-              cy="80"
-              r={28 + echoPulse * 8}
-              fill="none"
-              stroke="rgba(252,165,165,0.55)"
-              strokeWidth="1.5"
-            />
-            <circle
-              cx="190"
-              cy="80"
-              r={52 + echoPulse * 12}
-              fill="none"
-              stroke="rgba(252,165,165,0.28)"
-              strokeWidth="1.5"
-              strokeDasharray="5 7"
-            />
-            <circle
-              cx="190"
-              cy="80"
-              r={74 + echoPulse * 10}
-              fill="none"
-              stroke="rgba(247,247,244,0.14)"
-              strokeWidth="1"
-            />
-          </svg>
+          <SceneIllustration
+            src={staticFile('episodes/bagaimana-jika-tidak-punya-teman/scene-03.jpg')}
+            startSec={12.6}
+            width={560}
+            height={400}
+            motion="zoom-in"
+          />
 
           <p
             style={{
               fontFamily: "'DM Sans', sans-serif",
-              fontSize: 31,
-              fontWeight: 500,
-              color: 'rgba(247, 247, 244, 0.82)',
-              ...fadeSlide(frame, fps, 16.75, 18),
+              fontSize: 32,
+              fontWeight: 700,
+              color: '#ffffff',
+              ...fadeSlide(frame, fps, 16.5, 18),
             }}
           >
             Pikiran sendiri jadi terlalu berisik
@@ -422,13 +373,13 @@ export const BagaimanaJikaTidakPunyaTeman: React.FC = () => {
             style={{
               fontFamily: "'Fraunces', serif",
               fontStyle: 'italic',
-              fontSize: 42,
+              fontSize: 40,
               fontWeight: 500,
               color: CORAL,
-              marginTop: 6,
+              marginTop: 2,
               maxWidth: 740,
               lineHeight: 1.24,
-              ...fadeSlide(frame, fps, 19.8, 22),
+              ...fadeSlide(frame, fps, 19.4, 22),
             }}
           >
             “Nggak ada tempat buat cerita.”
@@ -467,76 +418,57 @@ export const BagaimanaJikaTidakPunyaTeman: React.FC = () => {
             style={{
               fontFamily: "'Instrument Serif', serif",
               fontStyle: 'italic',
-              fontSize: 186,
+              fontSize: 152,
               lineHeight: 0.84,
               color: CORAL,
-              ...fadeSlide(frame, fps, 24.7, 36),
+              ...fadeSlide(frame, fps, 24.4, 34),
             }}
           >
-            {cigVal} Batang
+            {cigVal} Batang / hari
           </div>
 
-          <div
-            style={{
-              fontFamily: "'DM Sans', sans-serif",
-              fontSize: 30,
-              fontWeight: 500,
-              color: 'rgba(247, 247, 244, 0.62)',
-              marginTop: -8,
-              ...fadeSlide(frame, fps, 25.75, 16),
-            }}
-          >
-            per hari
-          </div>
+          <SceneIllustration
+            src={staticFile('episodes/bagaimana-jika-tidak-punya-teman/scene-04.jpg')}
+            startSec={22.2}
+            width={560}
+            height={380}
+            motion="zoom-out"
+          />
 
-          <div style={{ marginTop: 10, ...fadeSlide(frame, fps, 27.0, 22) }}>
-            <div
+          <div style={{ marginTop: 4, ...fadeSlide(frame, fps, 27.0, 20) }}>
+            <span
               style={{
                 fontFamily: "'Fraunces', serif",
-                fontSize: 50,
+                fontSize: 42,
                 fontWeight: 600,
                 color: '#ffffff',
-                lineHeight: 1.14,
               }}
             >
-              Bukan karena
-            </div>
-            <div
+              Bukan karena{' '}
+            </span>
+            <span
               style={{
                 fontFamily: "'Instrument Serif', serif",
                 fontStyle: 'italic',
-                fontSize: 74,
-                color: 'rgba(247, 247, 244, 0.42)',
+                fontSize: 54,
+                color: 'rgba(247, 247, 244, 0.45)',
                 textDecoration: 'line-through',
                 textDecorationColor: CORAL,
                 textDecorationThickness: '3px',
-                lineHeight: 1.06,
-                marginTop: 4,
               }}
             >
               lo lemah.
-            </div>
+            </span>
           </div>
-
-          <div
-            style={{
-              width: interpolate(t, [28.2, 28.9], [0, 180], {
-                extrapolateLeft: 'clamp',
-                extrapolateRight: 'clamp',
-              }),
-              height: 2,
-              background: 'rgba(252, 165, 165, 0.55)',
-            }}
-          />
 
           <p
             style={{
               fontFamily: "'DM Sans', sans-serif",
-              fontSize: 35,
+              fontSize: 33,
               fontWeight: 700,
               color: '#ffffff',
               maxWidth: 740,
-              lineHeight: 1.35,
+              lineHeight: 1.32,
               ...fadeSlide(frame, fps, 28.35, 20),
             }}
           >
