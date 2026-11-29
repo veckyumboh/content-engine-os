@@ -1,0 +1,607 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "maxGapSec": 0.35,
+  "trimmedSilenceSec": 4.849,
+  "durationSec": 40.23,
+  "wordCount": 119,
+  "text": "Bagaimana jika seumur hidup, lo nggak punya satu pun teman?\n\nBulan pertama, mungkin rasanya damai banget. Nol drama. Nggak ada ajakan nongkrong yang terpaksa, dan seluruh waktu lo utuh buat diri sendiri.\n\nTapi lewat satu tahun, otak manusia mulai bereaksi aneh. Tanpa cermin dari orang lain, pikiran lo jadi terlalu berisik. Hal kecil terasa jauh lebih berat karena nggak ada tempat buat cerita.\n\nSecara riset, kesepian kronis punya dampak ke tubuh yang setara dengan merokok lima belas batang sehari. Bukan karena lo lemah, tapi manusia memang dirancang buat terhubung.\n\nLo nggak butuh seratus kenalan buat merasa cukup. Kadang, satu orang yang beneran dengerin sudah lebih dari cukup. Kalau lo sendiri, lebih pilih banyak teman atau cukup satu yang dekat?",
+  "words": [
+    {
+      "word": "Bagaimana",
+      "start": 0.099,
+      "end": 0.629
+    },
+    {
+      "word": "jika",
+      "start": 0.629,
+      "end": 0.841
+    },
+    {
+      "word": "seumur",
+      "start": 0.842,
+      "end": 1.113
+    },
+    {
+      "word": "hidup",
+      "start": 1.113,
+      "end": 1.596
+    },
+    {
+      "word": "lo",
+      "start": 1.832,
+      "end": 1.974
+    },
+    {
+      "word": "nggak",
+      "start": 1.974,
+      "end": 2.127
+    },
+    {
+      "word": "punya",
+      "start": 2.127,
+      "end": 2.316
+    },
+    {
+      "word": "satu",
+      "start": 2.316,
+      "end": 2.516
+    },
+    {
+      "word": "pun",
+      "start": 2.516,
+      "end": 2.646
+    },
+    {
+      "word": "teman",
+      "start": 2.646,
+      "end": 3.035
+    },
+    {
+      "word": "Bulan",
+      "start": 3.385,
+      "end": 3.645
+    },
+    {
+      "word": "pertama",
+      "start": 3.645,
+      "end": 4.246
+    },
+    {
+      "word": "mungkin",
+      "start": 4.494,
+      "end": 4.812
+    },
+    {
+      "word": "rasanya",
+      "start": 4.812,
+      "end": 5.189
+    },
+    {
+      "word": "damai",
+      "start": 5.189,
+      "end": 5.425
+    },
+    {
+      "word": "banget",
+      "start": 5.425,
+      "end": 5.932
+    },
+    {
+      "word": "Nol",
+      "start": 6.282,
+      "end": 6.647
+    },
+    {
+      "word": "drama",
+      "start": 6.647,
+      "end": 7.202
+    },
+    {
+      "word": "Nggak",
+      "start": 7.552,
+      "end": 7.705
+    },
+    {
+      "word": "ada",
+      "start": 7.705,
+      "end": 7.858
+    },
+    {
+      "word": "ajakan",
+      "start": 7.858,
+      "end": 8.165
+    },
+    {
+      "word": "nongkrong",
+      "start": 8.165,
+      "end": 8.424
+    },
+    {
+      "word": "yang",
+      "start": 8.424,
+      "end": 8.531
+    },
+    {
+      "word": "terpaksa",
+      "start": 8.53,
+      "end": 9.155
+    },
+    {
+      "word": "dan",
+      "start": 9.439,
+      "end": 9.627
+    },
+    {
+      "word": "seluruh",
+      "start": 9.627,
+      "end": 9.922
+    },
+    {
+      "word": "waktu",
+      "start": 9.922,
+      "end": 10.205
+    },
+    {
+      "word": "lo",
+      "start": 10.205,
+      "end": 10.299
+    },
+    {
+      "word": "utuh",
+      "start": 10.299,
+      "end": 10.5
+    },
+    {
+      "word": "buat",
+      "start": 10.5,
+      "end": 10.677
+    },
+    {
+      "word": "diri",
+      "start": 10.677,
+      "end": 10.83
+    },
+    {
+      "word": "sendiri",
+      "start": 10.83,
+      "end": 11.361
+    },
+    {
+      "word": "Tapi",
+      "start": 11.711,
+      "end": 11.982
+    },
+    {
+      "word": "lewat",
+      "start": 11.982,
+      "end": 12.183
+    },
+    {
+      "word": "satu",
+      "start": 12.183,
+      "end": 12.383
+    },
+    {
+      "word": "tahun",
+      "start": 12.383,
+      "end": 12.855
+    },
+    {
+      "word": "otak",
+      "start": 13.126,
+      "end": 13.374
+    },
+    {
+      "word": "manusia",
+      "start": 13.374,
+      "end": 13.751
+    },
+    {
+      "word": "mulai",
+      "start": 13.751,
+      "end": 13.975
+    },
+    {
+      "word": "bereaksi",
+      "start": 13.975,
+      "end": 14.341
+    },
+    {
+      "word": "aneh",
+      "start": 14.341,
+      "end": 14.801
+    },
+    {
+      "word": "Tanpa",
+      "start": 15.151,
+      "end": 15.422
+    },
+    {
+      "word": "cermin",
+      "start": 15.422,
+      "end": 15.741
+    },
+    {
+      "word": "dari",
+      "start": 15.741,
+      "end": 15.87
+    },
+    {
+      "word": "orang",
+      "start": 15.87,
+      "end": 16.082
+    },
+    {
+      "word": "lain",
+      "start": 16.082,
+      "end": 16.519
+    },
+    {
+      "word": "pikiran",
+      "start": 16.79,
+      "end": 17.12
+    },
+    {
+      "word": "lo",
+      "start": 17.12,
+      "end": 17.25
+    },
+    {
+      "word": "jadi",
+      "start": 17.25,
+      "end": 17.462
+    },
+    {
+      "word": "terlalu",
+      "start": 17.462,
+      "end": 17.781
+    },
+    {
+      "word": "berisik",
+      "start": 17.781,
+      "end": 18.311
+    },
+    {
+      "word": "Hal",
+      "start": 18.661,
+      "end": 18.85
+    },
+    {
+      "word": "kecil",
+      "start": 18.85,
+      "end": 19.133
+    },
+    {
+      "word": "terasa",
+      "start": 19.133,
+      "end": 19.404
+    },
+    {
+      "word": "jauh",
+      "start": 19.404,
+      "end": 19.652
+    },
+    {
+      "word": "lebih",
+      "start": 19.652,
+      "end": 19.829
+    },
+    {
+      "word": "berat",
+      "start": 19.829,
+      "end": 20.1
+    },
+    {
+      "word": "karena",
+      "start": 20.1,
+      "end": 20.336
+    },
+    {
+      "word": "nggak",
+      "start": 20.336,
+      "end": 20.442
+    },
+    {
+      "word": "ada",
+      "start": 20.442,
+      "end": 20.595
+    },
+    {
+      "word": "tempat",
+      "start": 20.595,
+      "end": 20.867
+    },
+    {
+      "word": "buat",
+      "start": 20.867,
+      "end": 21.02
+    },
+    {
+      "word": "cerita",
+      "start": 21.02,
+      "end": 21.527
+    },
+    {
+      "word": "Secara",
+      "start": 21.877,
+      "end": 22.254
+    },
+    {
+      "word": "riset",
+      "start": 22.254,
+      "end": 22.679
+    },
+    {
+      "word": "kesepian",
+      "start": 22.95,
+      "end": 23.339
+    },
+    {
+      "word": "kronis",
+      "start": 23.339,
+      "end": 23.634
+    },
+    {
+      "word": "punya",
+      "start": 23.634,
+      "end": 23.846
+    },
+    {
+      "word": "dampak",
+      "start": 23.846,
+      "end": 24.118
+    },
+    {
+      "word": "ke",
+      "start": 24.118,
+      "end": 24.165
+    },
+    {
+      "word": "tubuh",
+      "start": 24.165,
+      "end": 24.46
+    },
+    {
+      "word": "yang",
+      "start": 24.46,
+      "end": 24.577
+    },
+    {
+      "word": "setara",
+      "start": 24.577,
+      "end": 24.931
+    },
+    {
+      "word": "dengan",
+      "start": 24.931,
+      "end": 25.155
+    },
+    {
+      "word": "merokok",
+      "start": 25.155,
+      "end": 25.462
+    },
+    {
+      "word": "lima",
+      "start": 25.462,
+      "end": 25.651
+    },
+    {
+      "word": "belas",
+      "start": 25.651,
+      "end": 25.886
+    },
+    {
+      "word": "batang",
+      "start": 25.886,
+      "end": 26.122
+    },
+    {
+      "word": "sehari",
+      "start": 26.122,
+      "end": 26.665
+    },
+    {
+      "word": "Bukan",
+      "start": 27.015,
+      "end": 27.333
+    },
+    {
+      "word": "karena",
+      "start": 27.333,
+      "end": 27.557
+    },
+    {
+      "word": "lo",
+      "start": 27.557,
+      "end": 27.64
+    },
+    {
+      "word": "lemah",
+      "start": 27.64,
+      "end": 28.1
+    },
+    {
+      "word": "tapi",
+      "start": 28.336,
+      "end": 28.571
+    },
+    {
+      "word": "manusia",
+      "start": 28.571,
+      "end": 28.961
+    },
+    {
+      "word": "memang",
+      "start": 28.961,
+      "end": 29.185
+    },
+    {
+      "word": "dirancang",
+      "start": 29.185,
+      "end": 29.586
+    },
+    {
+      "word": "buat",
+      "start": 29.586,
+      "end": 29.751
+    },
+    {
+      "word": "terhubung",
+      "start": 29.751,
+      "end": 30.34
+    },
+    {
+      "word": "Lo",
+      "start": 30.69,
+      "end": 30.867
+    },
+    {
+      "word": "nggak",
+      "start": 30.867,
+      "end": 31.021
+    },
+    {
+      "word": "butuh",
+      "start": 31.021,
+      "end": 31.256
+    },
+    {
+      "word": "seratus",
+      "start": 31.256,
+      "end": 31.551
+    },
+    {
+      "word": "kenalan",
+      "start": 31.551,
+      "end": 31.929
+    },
+    {
+      "word": "buat",
+      "start": 31.929,
+      "end": 32.141
+    },
+    {
+      "word": "merasa",
+      "start": 32.141,
+      "end": 32.4
+    },
+    {
+      "word": "cukup",
+      "start": 32.4,
+      "end": 32.896
+    },
+    {
+      "word": "Kadang",
+      "start": 33.246,
+      "end": 33.788
+    },
+    {
+      "word": "satu",
+      "start": 34.071,
+      "end": 34.342
+    },
+    {
+      "word": "orang",
+      "start": 34.342,
+      "end": 34.531
+    },
+    {
+      "word": "yang",
+      "start": 34.531,
+      "end": 34.637
+    },
+    {
+      "word": "beneran",
+      "start": 34.637,
+      "end": 34.932
+    },
+    {
+      "word": "dengerin",
+      "start": 34.932,
+      "end": 35.227
+    },
+    {
+      "word": "sudah",
+      "start": 35.227,
+      "end": 35.463
+    },
+    {
+      "word": "lebih",
+      "start": 35.463,
+      "end": 35.663
+    },
+    {
+      "word": "dari",
+      "start": 35.663,
+      "end": 35.828
+    },
+    {
+      "word": "cukup",
+      "start": 35.828,
+      "end": 36.312
+    },
+    {
+      "word": "Kalau",
+      "start": 36.662,
+      "end": 36.909
+    },
+    {
+      "word": "lo",
+      "start": 36.909,
+      "end": 36.992
+    },
+    {
+      "word": "sendiri",
+      "start": 36.992,
+      "end": 37.558
+    },
+    {
+      "word": "lebih",
+      "start": 37.829,
+      "end": 38.053
+    },
+    {
+      "word": "pilih",
+      "start": 38.053,
+      "end": 38.23
+    },
+    {
+      "word": "banyak",
+      "start": 38.23,
+      "end": 38.466
+    },
+    {
+      "word": "teman",
+      "start": 38.466,
+      "end": 38.761
+    },
+    {
+      "word": "atau",
+      "start": 38.761,
+      "end": 38.914
+    },
+    {
+      "word": "cukup",
+      "start": 38.914,
+      "end": 39.126
+    },
+    {
+      "word": "satu",
+      "start": 39.126,
+      "end": 39.35
+    },
+    {
+      "word": "yang",
+      "start": 39.351,
+      "end": 39.468
+    },
+    {
+      "word": "dekat",
+      "start": 39.468,
+      "end": 39.928
+    }
+  ]
+}

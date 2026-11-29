@@ -43,10 +43,11 @@ locked visual system before writing scenes:
 2. **Generate free Indonesian VO + exact word timestamps (0 API keys):**
    ```bash
    uv run --with edge-tts python3 video-engine/scripts/generate_vo.py \
-     --text-file tasks/<nama-konten>/vo-script.txt \
+     --text-file tasks/what-if/<nama-konten>/vo-script.txt \
      --voice id-ID-ArdiNeural \
-     --rate "+4%" \
-     --out-dir tasks/<nama-konten>
+     --rate "+6%" \
+     --max-gap 0.35 \
+     --out-dir tasks/what-if/<nama-konten>
    ```
    - Voices: `id-ID-ArdiNeural` (male, friendly) or `id-ID-GadisNeural` (female,
      friendly). If the user supplies their own audio file (e.g. Google AI Studio
