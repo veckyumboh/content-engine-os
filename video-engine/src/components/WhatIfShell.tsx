@@ -6,6 +6,15 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from 'remotion';
+import '@fontsource/dm-sans/400.css';
+import '@fontsource/dm-sans/500.css';
+import '@fontsource/dm-sans/700.css';
+import '@fontsource/fraunces/500.css';
+import '@fontsource/fraunces/600.css';
+import '@fontsource/fraunces/700.css';
+import '@fontsource/fraunces/500-italic.css';
+import '@fontsource/instrument-serif/400.css';
+import '@fontsource/instrument-serif/400-italic.css';
 
 export interface WordTiming {
   word: string;
@@ -13,8 +22,7 @@ export interface WordTiming {
   end: number;
 }
 
-const FONT_CSS = `
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Instrument+Serif:ital@0;1&display=swap');
+const BASE_CSS = `
 * { box-sizing: border-box; margin: 0; padding: 0; }
 `;
 
@@ -105,7 +113,7 @@ export const WhatIfShell: React.FC<WhatIfShellProps> = ({
         overflow: 'hidden',
       }}
     >
-      <style>{FONT_CSS}</style>
+      <style>{BASE_CSS}</style>
 
       {/* Subtle analog film grain overlay */}
       <AbsoluteFill

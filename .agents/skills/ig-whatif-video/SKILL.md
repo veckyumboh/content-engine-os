@@ -69,22 +69,27 @@ locked visual system before writing scenes:
    - Keep visual elements inside Reels safe zones (top margin >= 120px, bottom
      margin >= 270px).
 
-4. **Render final MP4 to `hasil/what-if/<nama-konten>/`:**
+4. **Fast Visual QA & Render final MP4 to `hasil/what-if/<nama-konten>/`:**
    ```bash
-   cd video-engine && npx remotion render <CompositionId> \
-     ../hasil/what-if/<nama-konten>/video.mp4 \
-     --browser-executable=/usr/bin/google-chrome
+   # Optional first-time machine check (Node, Chrome/Edge, FFmpeg, offline fonts)
+   cd video-engine && npm run doctor
+
+   # Fast 6-frame contact sheet (~10s) before full render -> tasks/what-if/<nama-konten>/qa-sheet.png
+   cd video-engine && npm run qa -- <CompositionId> <nama-konten>
+
+   # Auto-detect browser, render final MP4, run ffprobe, and generate verify-sheet.png
+   cd video-engine && npm run render:episode -- <CompositionId> <nama-konten>
    ```
    - Save **only** the final upload-ready `.mp4` inside `hasil/what-if/<nama-konten>/`
      (`hasil/` is gitignored and stays local).
-   - Keep working files (scripts, `vo.mp3`, `vo-timings.json`, keyframe checks,
-     `manifest.txt`) inside `tasks/what-if/<nama-konten>/`.
+   - Keep working files (scripts, `vo.mp3`, `vo-timings.json`, `qa-sheet.png`,
+     `verify-sheet.png`, `manifest.txt`) inside `tasks/what-if/<nama-konten>/`.
 
 5. **Visual & audio QA before delivery:**
-   - Verify rendered video streams (resolution `1080x1920`, video + audio stream,
-     duration) using `ffprobe`.
-   - Extract 4–6 keyframes across the timeline with `ffmpeg` into
-     `tasks/<nama-konten>/qa-frames/` and inspect them visually for clipping,
-     safe-zone overlap, font loading, and visual consistency with Direction C.
+   - Inspect `tasks/what-if/<nama-konten>/qa-sheet.png` (before full render) and
+     `verify-sheet.png` (after render) visually for clipping, safe-zone overlap,
+     offline font loading, and visual consistency with Direction C.
+   - Verify the `ffprobe` output printed by `render:episode` (resolution
+     `1080x1920`, `30fps`, video + audio stream, duration).
    - Fix any visible defects and re-render before returning links. Do not upload
      or publish unless separately requested.
