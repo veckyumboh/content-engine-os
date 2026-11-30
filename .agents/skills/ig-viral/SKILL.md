@@ -93,6 +93,10 @@ small enough to read.
 - **Copy the formula, never the video.** The hook shape, the structure, the
   length, the pattern of cuts. Not their script, not their voice, not their
   edit. Attribute every row in the swipe file to the account it came from.
+- **Instagram and TikTok only — never fall back to YouTube / YouTube Shorts.**
+  Do not pull channels, view counts, or transcripts from YouTube or run
+  `yt_dlp` against YouTube as a substitute corpus. Stay strictly on Instagram
+  Reels (and the user's Saved collection) and TikTok.
 
 **What to capture per reel**, in the creator's own words:
 
@@ -110,23 +114,12 @@ small enough to read.
 Median is the important one. Without it you are back to ranking by follower
 count, which is the thing this skill exists to stop.
 
-**When Instagram will not show you enough:** the same hook grammar runs on
-YouTube Shorts, where view counts and transcripts are public and no login is
-involved. It is a legitimate second corpus, and the spoken hook is easier to
-get (if `yt_dlp` is already installed):
-
-```bash
-# view counts for a channel's shorts
-python3 -m yt_dlp --flat-playlist --playlist-end 40 -J \
-  "https://www.youtube.com/@HANDLE/shorts" > channel.json
-
-# the spoken first line of one short, from its auto-captions
-python3 -m yt_dlp --skip-download --write-auto-subs --sub-langs "en.*" \
-  --sub-format json3 -o hook "https://www.youtube.com/watch?v=VIDEO_ID"
-```
-
-Take every caption word with a timestamp under 3.0 seconds. That is the hook,
-as said, not as written.
+**When Instagram will not show you enough:** do not switch to YouTube. You may
+use **TikTok** as an additional short-form corpus (same human-speed reading
+rules, no automated scraping, and mark the platform/handle clearly), or pause
+and ask the user to open Instagram/TikTok in their own logged-in browser, share
+their **Saved collection**, or paste the video links, view counts, and opening
+hooks directly so you can build the TSV from real Instagram/TikTok data.
 
 ## Step 3: rank it
 
