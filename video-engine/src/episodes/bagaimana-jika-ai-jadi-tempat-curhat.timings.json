@@ -1,0 +1,622 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "maxGapSec": 0.35,
+  "trimmedSilenceSec": 4.015,
+  "durationSec": 41.44,
+  "wordCount": 122,
+  "text": "Bagaimana jika AI jadi satu-satunya tempat curhat lo, seumur hidup?\n\nAwalnya kerasa nyaman banget. Jam dua pagi lo ngetik panjang, dia langsung balas dalam dua detik. Nggak pernah ngehakimi, nggak pernah capek, dan selalu membenarkan perasaan lo.\n\nTapi masuk tahun kedua, ada hal pelan-pelan berubah di otak lo. Lo mulai gampang kesal sama manusia asli, karena mereka nggak selalu setuju dan nggak selalu langsung paham.\n\nMasalahnya, AI didesain buat bikin lo betah, bukan buat bikin lo tumbuh. Teman asli kadang bikin lo sakit hati, tapi justru dari situ lo belajar jujur dan dewasa.\n\nSemakin lo nyaman curhat ke layar, semakin lo lupa caranya didengar manusia beneran. Menurut lo, curhat ke AI itu solusi paling aman, atau malah jebakan kesepian yang paling halus?",
+  "words": [
+    {
+      "word": "Bagaimana",
+      "start": 0.099,
+      "end": 0.653
+    },
+    {
+      "word": "jika",
+      "start": 0.653,
+      "end": 0.889
+    },
+    {
+      "word": "AI",
+      "start": 0.889,
+      "end": 1.089
+    },
+    {
+      "word": "jadi",
+      "start": 1.089,
+      "end": 1.29
+    },
+    {
+      "word": "satu-satunya",
+      "start": 1.29,
+      "end": 1.867
+    },
+    {
+      "word": "tempat",
+      "start": 1.867,
+      "end": 2.115
+    },
+    {
+      "word": "curhat",
+      "start": 2.115,
+      "end": 2.398
+    },
+    {
+      "word": "lo",
+      "start": 2.398,
+      "end": 2.728
+    },
+    {
+      "word": "seumur",
+      "start": 2.952,
+      "end": 3.294
+    },
+    {
+      "word": "hidup",
+      "start": 3.294,
+      "end": 3.813
+    },
+    {
+      "word": "Awalnya",
+      "start": 4.163,
+      "end": 4.647
+    },
+    {
+      "word": "kerasa",
+      "start": 4.647,
+      "end": 4.941
+    },
+    {
+      "word": "nyaman",
+      "start": 4.942,
+      "end": 5.201
+    },
+    {
+      "word": "banget",
+      "start": 5.201,
+      "end": 5.732
+    },
+    {
+      "word": "Jam",
+      "start": 6.082,
+      "end": 6.33
+    },
+    {
+      "word": "dua",
+      "start": 6.33,
+      "end": 6.46
+    },
+    {
+      "word": "pagi",
+      "start": 6.46,
+      "end": 6.731
+    },
+    {
+      "word": "lo",
+      "start": 6.731,
+      "end": 6.837
+    },
+    {
+      "word": "ngetik",
+      "start": 6.837,
+      "end": 7.026
+    },
+    {
+      "word": "panjang",
+      "start": 7.026,
+      "end": 7.568
+    },
+    {
+      "word": "dia",
+      "start": 7.804,
+      "end": 7.981
+    },
+    {
+      "word": "langsung",
+      "start": 7.981,
+      "end": 8.252
+    },
+    {
+      "word": "balas",
+      "start": 8.252,
+      "end": 8.547
+    },
+    {
+      "word": "dalam",
+      "start": 8.547,
+      "end": 8.759
+    },
+    {
+      "word": "dua",
+      "start": 8.759,
+      "end": 8.889
+    },
+    {
+      "word": "detik",
+      "start": 8.889,
+      "end": 9.302
+    },
+    {
+      "word": "Nggak",
+      "start": 9.652,
+      "end": 9.864
+    },
+    {
+      "word": "pernah",
+      "start": 9.864,
+      "end": 10.088
+    },
+    {
+      "word": "ngehakimi",
+      "start": 10.088,
+      "end": 10.702
+    },
+    {
+      "word": "nggak",
+      "start": 10.973,
+      "end": 11.185
+    },
+    {
+      "word": "pernah",
+      "start": 11.185,
+      "end": 11.386
+    },
+    {
+      "word": "capek",
+      "start": 11.386,
+      "end": 11.822
+    },
+    {
+      "word": "dan",
+      "start": 12.07,
+      "end": 12.258
+    },
+    {
+      "word": "selalu",
+      "start": 12.258,
+      "end": 12.541
+    },
+    {
+      "word": "membenarkan",
+      "start": 12.541,
+      "end": 13.001
+    },
+    {
+      "word": "perasaan",
+      "start": 13.001,
+      "end": 13.367
+    },
+    {
+      "word": "lo",
+      "start": 13.367,
+      "end": 13.673
+    },
+    {
+      "word": "Tapi",
+      "start": 14.023,
+      "end": 14.283
+    },
+    {
+      "word": "masuk",
+      "start": 14.283,
+      "end": 14.519
+    },
+    {
+      "word": "tahun",
+      "start": 14.519,
+      "end": 14.731
+    },
+    {
+      "word": "kedua",
+      "start": 14.731,
+      "end": 15.238
+    },
+    {
+      "word": "ada",
+      "start": 15.509,
+      "end": 15.71
+    },
+    {
+      "word": "hal",
+      "start": 15.71,
+      "end": 15.84
+    },
+    {
+      "word": "pelan-pelan",
+      "start": 15.84,
+      "end": 16.182
+    },
+    {
+      "word": "berubah",
+      "start": 16.182,
+      "end": 16.5
+    },
+    {
+      "word": "di",
+      "start": 16.5,
+      "end": 16.571
+    },
+    {
+      "word": "otak",
+      "start": 16.571,
+      "end": 16.818
+    },
+    {
+      "word": "lo",
+      "start": 16.818,
+      "end": 17.125
+    },
+    {
+      "word": "Lo",
+      "start": 17.475,
+      "end": 17.605
+    },
+    {
+      "word": "mulai",
+      "start": 17.605,
+      "end": 17.829
+    },
+    {
+      "word": "gampang",
+      "start": 17.829,
+      "end": 18.112
+    },
+    {
+      "word": "kesal",
+      "start": 18.112,
+      "end": 18.383
+    },
+    {
+      "word": "sama",
+      "start": 18.383,
+      "end": 18.607
+    },
+    {
+      "word": "manusia",
+      "start": 18.607,
+      "end": 18.949
+    },
+    {
+      "word": "asli",
+      "start": 18.949,
+      "end": 19.457
+    },
+    {
+      "word": "karena",
+      "start": 19.728,
+      "end": 19.975
+    },
+    {
+      "word": "mereka",
+      "start": 19.975,
+      "end": 20.223
+    },
+    {
+      "word": "nggak",
+      "start": 20.223,
+      "end": 20.353
+    },
+    {
+      "word": "selalu",
+      "start": 20.353,
+      "end": 20.589
+    },
+    {
+      "word": "setuju",
+      "start": 20.589,
+      "end": 21.037
+    },
+    {
+      "word": "dan",
+      "start": 21.037,
+      "end": 21.202
+    },
+    {
+      "word": "nggak",
+      "start": 21.202,
+      "end": 21.355
+    },
+    {
+      "word": "selalu",
+      "start": 21.355,
+      "end": 21.638
+    },
+    {
+      "word": "langsung",
+      "start": 21.638,
+      "end": 21.945
+    },
+    {
+      "word": "paham",
+      "start": 21.945,
+      "end": 22.428
+    },
+    {
+      "word": "Masalahnya",
+      "start": 22.778,
+      "end": 23.556
+    },
+    {
+      "word": "AI",
+      "start": 23.815,
+      "end": 23.992
+    },
+    {
+      "word": "didesain",
+      "start": 23.992,
+      "end": 24.417
+    },
+    {
+      "word": "buat",
+      "start": 24.417,
+      "end": 24.582
+    },
+    {
+      "word": "bikin",
+      "start": 24.582,
+      "end": 24.794
+    },
+    {
+      "word": "lo",
+      "start": 24.794,
+      "end": 24.877
+    },
+    {
+      "word": "betah",
+      "start": 24.877,
+      "end": 25.337
+    },
+    {
+      "word": "bukan",
+      "start": 25.537,
+      "end": 25.82
+    },
+    {
+      "word": "buat",
+      "start": 25.82,
+      "end": 25.985
+    },
+    {
+      "word": "bikin",
+      "start": 25.985,
+      "end": 26.221
+    },
+    {
+      "word": "lo",
+      "start": 26.221,
+      "end": 26.304
+    },
+    {
+      "word": "tumbuh",
+      "start": 26.304,
+      "end": 26.787
+    },
+    {
+      "word": "Teman",
+      "start": 27.137,
+      "end": 27.349
+    },
+    {
+      "word": "asli",
+      "start": 27.349,
+      "end": 27.667
+    },
+    {
+      "word": "kadang",
+      "start": 27.667,
+      "end": 27.915
+    },
+    {
+      "word": "bikin",
+      "start": 27.915,
+      "end": 28.104
+    },
+    {
+      "word": "lo",
+      "start": 28.104,
+      "end": 28.174
+    },
+    {
+      "word": "sakit",
+      "start": 28.174,
+      "end": 28.422
+    },
+    {
+      "word": "hati",
+      "start": 28.422,
+      "end": 28.894
+    },
+    {
+      "word": "tapi",
+      "start": 29.189,
+      "end": 29.413
+    },
+    {
+      "word": "justru",
+      "start": 29.413,
+      "end": 29.731
+    },
+    {
+      "word": "dari",
+      "start": 29.731,
+      "end": 29.872
+    },
+    {
+      "word": "situ",
+      "start": 29.872,
+      "end": 30.108
+    },
+    {
+      "word": "lo",
+      "start": 30.108,
+      "end": 30.203
+    },
+    {
+      "word": "belajar",
+      "start": 30.203,
+      "end": 30.533
+    },
+    {
+      "word": "jujur",
+      "start": 30.533,
+      "end": 30.922
+    },
+    {
+      "word": "dan",
+      "start": 30.922,
+      "end": 31.075
+    },
+    {
+      "word": "dewasa",
+      "start": 31.075,
+      "end": 31.653
+    },
+    {
+      "word": "Semakin",
+      "start": 32.003,
+      "end": 32.392
+    },
+    {
+      "word": "lo",
+      "start": 32.392,
+      "end": 32.498
+    },
+    {
+      "word": "nyaman",
+      "start": 32.498,
+      "end": 32.746
+    },
+    {
+      "word": "curhat",
+      "start": 32.746,
+      "end": 33.005
+    },
+    {
+      "word": "ke",
+      "start": 33.005,
+      "end": 33.064
+    },
+    {
+      "word": "layar",
+      "start": 33.064,
+      "end": 33.571
+    },
+    {
+      "word": "semakin",
+      "start": 33.819,
+      "end": 34.208
+    },
+    {
+      "word": "lo",
+      "start": 34.208,
+      "end": 34.303
+    },
+    {
+      "word": "lupa",
+      "start": 34.303,
+      "end": 34.491
+    },
+    {
+      "word": "caranya",
+      "start": 34.491,
+      "end": 34.845
+    },
+    {
+      "word": "didengar",
+      "start": 34.845,
+      "end": 35.163
+    },
+    {
+      "word": "manusia",
+      "start": 35.163,
+      "end": 35.517
+    },
+    {
+      "word": "beneran",
+      "start": 35.517,
+      "end": 36.036
+    },
+    {
+      "word": "Menurut",
+      "start": 36.386,
+      "end": 36.704
+    },
+    {
+      "word": "lo",
+      "start": 36.704,
+      "end": 37.035
+    },
+    {
+      "word": "curhat",
+      "start": 37.306,
+      "end": 37.636
+    },
+    {
+      "word": "ke",
+      "start": 37.636,
+      "end": 37.707
+    },
+    {
+      "word": "AI",
+      "start": 37.707,
+      "end": 37.836
+    },
+    {
+      "word": "itu",
+      "start": 37.836,
+      "end": 38.013
+    },
+    {
+      "word": "solusi",
+      "start": 38.013,
+      "end": 38.332
+    },
+    {
+      "word": "paling",
+      "start": 38.332,
+      "end": 38.52
+    },
+    {
+      "word": "aman",
+      "start": 38.52,
+      "end": 38.98
+    },
+    {
+      "word": "atau",
+      "start": 39.216,
+      "end": 39.44
+    },
+    {
+      "word": "malah",
+      "start": 39.44,
+      "end": 39.617
+    },
+    {
+      "word": "jebakan",
+      "start": 39.617,
+      "end": 39.947
+    },
+    {
+      "word": "kesepian",
+      "start": 39.947,
+      "end": 40.325
+    },
+    {
+      "word": "yang",
+      "start": 40.325,
+      "end": 40.443
+    },
+    {
+      "word": "paling",
+      "start": 40.443,
+      "end": 40.631
+    },
+    {
+      "word": "halus",
+      "start": 40.631,
+      "end": 41.138
+    }
+  ]
+}

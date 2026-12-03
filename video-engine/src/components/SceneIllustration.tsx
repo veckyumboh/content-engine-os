@@ -72,9 +72,9 @@ export const SceneIllustration: React.FC<SceneIllustrationProps> = ({
         overflow: 'hidden',
         mixBlendMode: 'lighten',
         WebkitMaskImage:
-          'radial-gradient(ellipse 76% 76% at 50% 50%, #000000 54%, transparent 100%)',
+          'radial-gradient(ellipse 48% 48% at 50% 50%, #000000 42%, transparent 96%)',
         maskImage:
-          'radial-gradient(ellipse 76% 76% at 50% 50%, #000000 54%, transparent 100%)',
+          'radial-gradient(ellipse 48% 48% at 50% 50%, #000000 42%, transparent 96%)',
       }}
     >
       <Img

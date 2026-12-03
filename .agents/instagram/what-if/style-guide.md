@@ -1,4 +1,4 @@
-# Brand & Visual Style Guide — What If (`@whatif`)
+# Brand & Visual Style Guide — What If (`@whatif.media21`)
 
 Panduan gaya visual dan suara untuk akun video pendek (Instagram Reels / TikTok 9:16 `1080 x 1920`) bertema **"What If / Bagaimana Jika..."** lintas niche (kehidupan, asmara, kejadian alam, game, dll).
 
@@ -8,7 +8,7 @@ Panduan gaya visual dan suara untuk akun video pendek (Instagram Reels / TikTok 
 **Direction C — Pure Kinetic Type** (`style-references/v2-c-kinetic.png`)
 
 - **Canvas:** Matte off-black (`#0d0e11` dengan radial lembut `#1c1d22`) + overlay *analog film grain* tipis (`opacity ~0.08`).
-- **Header (Style 4 — Clean Minimal):** Hanya watermark halus `@whatif` di tengah atas (`DM Sans` 500, `rgba(255,255,255,0.36)`, tanpa kotak/pill/progress bar). Bisa juga dihilangkan total di scene tertentu.
+- **Header (Style 4 — Clean Minimal):** Hanya watermark halus `@whatif.media21` di tengah atas (`DM Sans` 500, `rgba(255,255,255,0.36)`, tanpa kotak/pill/progress bar). Bisa juga dihilangkan total di scene tertentu.
 - **Struktur Visual:** **Nol kotak / nol kartu rounded.** Fokus penuh pada tipografi besar yang ekspresif, angka atau ilustrasi vektor sederhana sebagai *focal point*, garis penghubung tipis (`1–2px`), dan ruang napas luas.
 - **Tipografi:**
   - Display / Judul: `Fraunces` (600–700) dengan penekanan *italic* berwarna aksen.
@@ -45,7 +45,7 @@ Kanvas tetap gelap matte & konsisten, hanya warna aksen yang menyesuaikan topik:
 ## 5. Karakter & Ilustrasi Hybrid (Locked Mascot + Editorial Zine Scenes)
 **Deadpan Zine Kid** (`character-references/char-01-zinekid.png`) + **Scene Illustrations** (`SceneIllustration.tsx`)
 
-- **Identitas Karakter (`ZineKid.tsx`):** Sketsa tinta mentah (*raw ink zine*), mata sayu *deadpan* berkantung tipis, rambut *fringe* indie agak berantakan, *boxy hoodie* oversized, tali *totebag* selempang, *earphone* kabel berwarna aksen, dan tanda tanya `?` miring melayang. Dipakai di **Hook** & **Penutup** sebagai identitas akun `@whatif`.
+- **Identitas Karakter (`ZineKid.tsx`):** Sketsa tinta mentah (*raw ink zine*), mata sayu *deadpan* berkantung tipis, rambut *fringe* indie agak berantakan, *boxy hoodie* oversized, tali *totebag* selempang, *earphone* kabel berwarna aksen, dan tanda tanya `?` miring melayang. Dipakai di **Hook** & **Penutup** sebagai identitas akun `@whatif.media21`.
 - **Ilustrasi Adegan Scene Tengah (`SceneIllustration.tsx`):** Untuk beat cerita/twist/fakta agar video tidak penuh tulisan saja, generate 2–4 ilustrasi adegan khusus (4:3) dengan gaya terkunci:
   - Kanvas solid flat matte off-black `#0d0e11`, garis tinta off-white `#f4f1ea` bergaya *raw ink indie zine*, **1 warna aksen saja** sesuai palet niche/beat (misal Soft Lime `#d9f99d` atau Soft Coral `#fca5a5`), margin gelap luas, **nol teks/angka/bingkai**, flat 2D (bukan 3D/fotorealistik/neon).
   - Dirender lewat `SceneIllustration` (radial vignette mask + `mixBlendMode: 'lighten'` + *zoom/float* halus) supaya menyatu tanpa kotak di atas kanvas `#0d0e11`.

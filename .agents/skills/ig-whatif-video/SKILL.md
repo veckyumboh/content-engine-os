@@ -10,7 +10,7 @@ description: >-
 # ig-whatif-video
 
 Produce complete, voiced, 9:16 vertical MP4 videos (`1080 x 1920`, 30fps) for
-the **What If** (`@whatif`) account from a raw hypothetical idea (*"Bagaimana
+the **What If** (`@whatif.media21`) account from a raw hypothetical idea (*"Bagaimana
 jika..."*) across any niche (kehidupan, asmara, kejadian alam, game, sains).
 
 ## Source of Truth
@@ -19,7 +19,7 @@ Always read `.agents/instagram/what-if/style-guide.md` and respect its
 locked visual system before writing scenes:
 
 - **Primary style:** Direction C — Pure Kinetic Type (matte dark canvas with
-  subtle film grain, clean `@whatif` watermark header, zero rounded SaaS boxes,
+  subtle film grain, clean `@whatif.media21` watermark header, zero rounded SaaS boxes,
   `Fraunces` + `Instrument Serif` italic + `DM Sans`, giant focal numbers or
   minimal vector motifs, hairline connectors, raw non-box kinetic subtitles).
 - **Optional scene variations:** Direction A (sharp Swiss editorial horizontal

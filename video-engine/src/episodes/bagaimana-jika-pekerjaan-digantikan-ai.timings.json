@@ -1,0 +1,537 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "maxGapSec": 0.35,
+  "trimmedSilenceSec": 4.457,
+  "durationSec": 38.394,
+  "wordCount": 105,
+  "text": "Bagaimana jika besok pagi lo bangun, dan pekerjaan lo resmi digantikan AI?\n\nHari pertama, pasti rasanya campur aduk. Nggak ada lagi rapat panjang, nggak ada revisi tengah malam, dan alarm pagi bisa lo matiin.\n\nTapi masuk bulan ketiga, baru kerasa paniknya. Tabungan mulai menipis. Lowongan di bidang lo ikut hilang, dan pengalaman bertahun-tahun tiba-tiba terasa nggak berlaku lagi.\n\nFaktanya, AI jarang menggantikan satu profesi secara utuh. Yang paling cepat tersingkir adalah tugas yang repetitif, dan orang yang menolak belajar cara pakainya.\n\nJadi bukan soal lo lawan mesin. Tapi seberapa cepat lo bisa jadi orang yang mengendalikannya. Menurut lo, pekerjaan apa yang paling mustahil digantikan AI?",
+  "words": [
+    {
+      "word": "Bagaimana",
+      "start": 0.099,
+      "end": 0.606
+    },
+    {
+      "word": "jika",
+      "start": 0.606,
+      "end": 0.806
+    },
+    {
+      "word": "besok",
+      "start": 0.806,
+      "end": 1.054
+    },
+    {
+      "word": "pagi",
+      "start": 1.054,
+      "end": 1.254
+    },
+    {
+      "word": "lo",
+      "start": 1.254,
+      "end": 1.337
+    },
+    {
+      "word": "bangun",
+      "start": 1.337,
+      "end": 1.844
+    },
+    {
+      "word": "dan",
+      "start": 2.115,
+      "end": 2.316
+    },
+    {
+      "word": "pekerjaan",
+      "start": 2.316,
+      "end": 2.74
+    },
+    {
+      "word": "lo",
+      "start": 2.74,
+      "end": 2.846
+    },
+    {
+      "word": "resmi",
+      "start": 2.846,
+      "end": 3.082
+    },
+    {
+      "word": "digantikan",
+      "start": 3.082,
+      "end": 3.53
+    },
+    {
+      "word": "AI",
+      "start": 3.53,
+      "end": 3.872
+    },
+    {
+      "word": "Hari",
+      "start": 4.222,
+      "end": 4.446
+    },
+    {
+      "word": "pertama",
+      "start": 4.446,
+      "end": 5.06
+    },
+    {
+      "word": "pasti",
+      "start": 5.319,
+      "end": 5.638
+    },
+    {
+      "word": "rasanya",
+      "start": 5.638,
+      "end": 5.991
+    },
+    {
+      "word": "campur",
+      "start": 5.991,
+      "end": 6.262
+    },
+    {
+      "word": "aduk",
+      "start": 6.263,
+      "end": 6.722
+    },
+    {
+      "word": "Nggak",
+      "start": 7.072,
+      "end": 7.225
+    },
+    {
+      "word": "ada",
+      "start": 7.225,
+      "end": 7.378
+    },
+    {
+      "word": "lagi",
+      "start": 7.379,
+      "end": 7.579
+    },
+    {
+      "word": "rapat",
+      "start": 7.579,
+      "end": 7.791
+    },
+    {
+      "word": "panjang",
+      "start": 7.791,
+      "end": 8.345
+    },
+    {
+      "word": "nggak",
+      "start": 8.593,
+      "end": 8.758
+    },
+    {
+      "word": "ada",
+      "start": 8.758,
+      "end": 8.9
+    },
+    {
+      "word": "revisi",
+      "start": 8.9,
+      "end": 9.183
+    },
+    {
+      "word": "tengah",
+      "start": 9.183,
+      "end": 9.371
+    },
+    {
+      "word": "malam",
+      "start": 9.371,
+      "end": 9.82
+    },
+    {
+      "word": "dan",
+      "start": 10.067,
+      "end": 10.256
+    },
+    {
+      "word": "alarm",
+      "start": 10.256,
+      "end": 10.48
+    },
+    {
+      "word": "pagi",
+      "start": 10.48,
+      "end": 10.763
+    },
+    {
+      "word": "bisa",
+      "start": 10.763,
+      "end": 10.975
+    },
+    {
+      "word": "lo",
+      "start": 10.975,
+      "end": 11.046
+    },
+    {
+      "word": "matiin",
+      "start": 11.046,
+      "end": 11.577
+    },
+    {
+      "word": "Tapi",
+      "start": 11.927,
+      "end": 12.151
+    },
+    {
+      "word": "masuk",
+      "start": 12.151,
+      "end": 12.398
+    },
+    {
+      "word": "bulan",
+      "start": 12.398,
+      "end": 12.61
+    },
+    {
+      "word": "ketiga",
+      "start": 12.61,
+      "end": 13.165
+    },
+    {
+      "word": "baru",
+      "start": 13.401,
+      "end": 13.66
+    },
+    {
+      "word": "kerasa",
+      "start": 13.66,
+      "end": 13.919
+    },
+    {
+      "word": "paniknya",
+      "start": 13.919,
+      "end": 14.521
+    },
+    {
+      "word": "Tabungan",
+      "start": 14.871,
+      "end": 15.343
+    },
+    {
+      "word": "mulai",
+      "start": 15.343,
+      "end": 15.567
+    },
+    {
+      "word": "menipis",
+      "start": 15.567,
+      "end": 16.168
+    },
+    {
+      "word": "Lowongan",
+      "start": 16.518,
+      "end": 16.872
+    },
+    {
+      "word": "di",
+      "start": 16.872,
+      "end": 16.943
+    },
+    {
+      "word": "bidang",
+      "start": 16.943,
+      "end": 17.19
+    },
+    {
+      "word": "lo",
+      "start": 17.19,
+      "end": 17.284
+    },
+    {
+      "word": "ikut",
+      "start": 17.285,
+      "end": 17.497
+    },
+    {
+      "word": "hilang",
+      "start": 17.497,
+      "end": 17.957
+    },
+    {
+      "word": "dan",
+      "start": 18.228,
+      "end": 18.44
+    },
+    {
+      "word": "pengalaman",
+      "start": 18.44,
+      "end": 18.829
+    },
+    {
+      "word": "bertahun-tahun",
+      "start": 18.829,
+      "end": 19.372
+    },
+    {
+      "word": "tiba-tiba",
+      "start": 19.372,
+      "end": 19.867
+    },
+    {
+      "word": "terasa",
+      "start": 19.867,
+      "end": 20.221
+    },
+    {
+      "word": "nggak",
+      "start": 20.221,
+      "end": 20.374
+    },
+    {
+      "word": "berlaku",
+      "start": 20.374,
+      "end": 20.669
+    },
+    {
+      "word": "lagi",
+      "start": 20.669,
+      "end": 21.117
+    },
+    {
+      "word": "Faktanya",
+      "start": 21.467,
+      "end": 22.163
+    },
+    {
+      "word": "AI",
+      "start": 22.434,
+      "end": 22.611
+    },
+    {
+      "word": "jarang",
+      "start": 22.611,
+      "end": 22.87
+    },
+    {
+      "word": "menggantikan",
+      "start": 22.87,
+      "end": 23.342
+    },
+    {
+      "word": "satu",
+      "start": 23.342,
+      "end": 23.578
+    },
+    {
+      "word": "profesi",
+      "start": 23.578,
+      "end": 23.991
+    },
+    {
+      "word": "secara",
+      "start": 23.991,
+      "end": 24.262
+    },
+    {
+      "word": "utuh",
+      "start": 24.262,
+      "end": 24.722
+    },
+    {
+      "word": "Yang",
+      "start": 25.072,
+      "end": 25.237
+    },
+    {
+      "word": "paling",
+      "start": 25.237,
+      "end": 25.425
+    },
+    {
+      "word": "cepat",
+      "start": 25.425,
+      "end": 25.638
+    },
+    {
+      "word": "tersingkir",
+      "start": 25.638,
+      "end": 26.086
+    },
+    {
+      "word": "adalah",
+      "start": 26.086,
+      "end": 26.357
+    },
+    {
+      "word": "tugas",
+      "start": 26.357,
+      "end": 26.687
+    },
+    {
+      "word": "yang",
+      "start": 26.687,
+      "end": 26.781
+    },
+    {
+      "word": "repetitif",
+      "start": 26.781,
+      "end": 27.406
+    },
+    {
+      "word": "dan",
+      "start": 27.678,
+      "end": 27.866
+    },
+    {
+      "word": "orang",
+      "start": 27.866,
+      "end": 28.114
+    },
+    {
+      "word": "yang",
+      "start": 28.114,
+      "end": 28.22
+    },
+    {
+      "word": "menolak",
+      "start": 28.22,
+      "end": 28.48
+    },
+    {
+      "word": "belajar",
+      "start": 28.48,
+      "end": 28.857
+    },
+    {
+      "word": "cara",
+      "start": 28.857,
+      "end": 29.046
+    },
+    {
+      "word": "pakainya",
+      "start": 29.046,
+      "end": 29.659
+    },
+    {
+      "word": "Jadi",
+      "start": 30.009,
+      "end": 30.316
+    },
+    {
+      "word": "bukan",
+      "start": 30.316,
+      "end": 30.564
+    },
+    {
+      "word": "soal",
+      "start": 30.564,
+      "end": 30.799
+    },
+    {
+      "word": "lo",
+      "start": 30.799,
+      "end": 30.917
+    },
+    {
+      "word": "lawan",
+      "start": 30.917,
+      "end": 31.141
+    },
+    {
+      "word": "mesin",
+      "start": 31.141,
+      "end": 31.613
+    },
+    {
+      "word": "Tapi",
+      "start": 31.963,
+      "end": 32.211
+    },
+    {
+      "word": "seberapa",
+      "start": 32.211,
+      "end": 32.541
+    },
+    {
+      "word": "cepat",
+      "start": 32.541,
+      "end": 32.836
+    },
+    {
+      "word": "lo",
+      "start": 32.836,
+      "end": 33.001
+    },
+    {
+      "word": "bisa",
+      "start": 33.001,
+      "end": 33.225
+    },
+    {
+      "word": "jadi",
+      "start": 33.225,
+      "end": 33.414
+    },
+    {
+      "word": "orang",
+      "start": 33.414,
+      "end": 33.673
+    },
+    {
+      "word": "yang",
+      "start": 33.673,
+      "end": 33.791
+    },
+    {
+      "word": "mengendalikannya",
+      "start": 33.791,
+      "end": 34.593
+    },
+    {
+      "word": "Menurut",
+      "start": 34.943,
+      "end": 35.309
+    },
+    {
+      "word": "lo",
+      "start": 35.309,
+      "end": 35.639
+    },
+    {
+      "word": "pekerjaan",
+      "start": 35.898,
+      "end": 36.323
+    },
+    {
+      "word": "apa",
+      "start": 36.323,
+      "end": 36.511
+    },
+    {
+      "word": "yang",
+      "start": 36.511,
+      "end": 36.641
+    },
+    {
+      "word": "paling",
+      "start": 36.641,
+      "end": 36.83
+    },
+    {
+      "word": "mustahil",
+      "start": 36.83,
+      "end": 37.254
+    },
+    {
+      "word": "digantikan",
+      "start": 37.254,
+      "end": 37.714
+    },
+    {
+      "word": "AI",
+      "start": 37.714,
+      "end": 38.092
+    }
+  ]
+}

@@ -82,7 +82,7 @@ export const BagaimanaJikaTidakPunyaTeman: React.FC = () => {
   });
 
   return (
-    <WhatIfShell handle="@whatif" accentColor={activeAccent} words={words}>
+    <WhatIfShell handle="@whatif.media21" accentColor={activeAccent} words={words}>
       <Audio src={staticFile('episodes/bagaimana-jika-tidak-punya-teman/vo.mp3')} />
 
       {/* ============ SCENE 1: HOOK (0.00 - 3.22s) ============ */}

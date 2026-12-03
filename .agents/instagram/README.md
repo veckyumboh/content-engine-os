@@ -6,7 +6,7 @@ Semua konteks brand dipisahkan ke 3 payung utama agar riset (`swipe.md`), gaya b
 
 1. **`tugasin/`** — Brand edukasi pribadi (`@tugasingeh` & `@learnwithvecky`): Microsoft Office, skripsi, produktivitas tugas.
    - `brand-context.md`, `voice.md`, `swipe.md`, `design-templates/` (`tutorial-style.md` + 3 referensi PNG), `log.md`
-2. **`what-if/`** — Akun konten hipotetis (`@whatif`): video 9:16 *Pure Kinetic Type* + maskot `ZineKid` (Remotion).
+2. **`what-if/`** — Akun konten hipotetis (`@whatif.media21`): video 9:16 *Pure Kinetic Type* + maskot `ZineKid` (Remotion).
    - `brand-context.md`, `style-guide.md`, `character-references/`, `style-references/`, `log.md`
 3. **`creactixa/`** — Payung agensi/kantor berisi 1 rak utama semua brand context klien + folder kerja klien (dibuat otomatis saat klien digarap):
    - **`creactixa/brand-context/`** — **Taruh semua file brand context klien di sini:**

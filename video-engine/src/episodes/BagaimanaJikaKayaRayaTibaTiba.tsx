@@ -90,7 +90,7 @@ export const BagaimanaJikaKayaRayaTibaTiba: React.FC = () => {
   });
 
   return (
-    <WhatIfShell handle="@whatif" accentColor={activeAccent} words={words}>
+    <WhatIfShell handle="@whatif.media21" accentColor={activeAccent} words={words}>
       <Audio src={staticFile('episodes/bagaimana-jika-kaya-raya-tiba-tiba/vo.mp3')} />
 
       {/* ============ SCENE 1: HOOK (0.00 - 5.10s) ============ */}

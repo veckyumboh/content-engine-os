@@ -69,7 +69,7 @@ interface WhatIfShellProps {
 }
 
 export const WhatIfShell: React.FC<WhatIfShellProps> = ({
-  handle = '@whatif',
+  handle = '@whatif.media21',
   accentColor,
   words,
   children,
