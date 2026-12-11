@@ -1,0 +1,772 @@
+{
+  "voice": "ElevenLabs-Custom-v2",
+  "durationSec": 60.029,
+  "wordCount": 153,
+  "words": [
+    {
+      "word": "Jujur,",
+      "start": 0.02,
+      "end": 0.8
+    },
+    {
+      "word": "gue",
+      "start": 1.13,
+      "end": 1.305
+    },
+    {
+      "word": "kira",
+      "start": 1.305,
+      "end": 1.615
+    },
+    {
+      "word": "kolaborasi",
+      "start": 1.615,
+      "end": 2.389
+    },
+    {
+      "word": "Mobile",
+      "start": 2.389,
+      "end": 2.854
+    },
+    {
+      "word": "Legends",
+      "start": 2.854,
+      "end": 3.225
+    },
+    {
+      "word": "bareng",
+      "start": 3.225,
+      "end": 3.575
+    },
+    {
+      "word": "Avatar",
+      "start": 3.575,
+      "end": 4.04
+    },
+    {
+      "word": "bakal",
+      "start": 4.04,
+      "end": 4.37
+    },
+    {
+      "word": "gacha",
+      "start": 4.37,
+      "end": 4.7
+    },
+    {
+      "word": "mahal",
+      "start": 4.7,
+      "end": 5.03
+    },
+    {
+      "word": "lagi.",
+      "start": 5.03,
+      "end": 5.34
+    },
+    {
+      "word": "Ternyata",
+      "start": 5.83,
+      "end": 6.373
+    },
+    {
+      "word": "Moonton",
+      "start": 6.373,
+      "end": 6.772
+    },
+    {
+      "word": "malah",
+      "start": 6.772,
+      "end": 7.127
+    },
+    {
+      "word": "nyuruh",
+      "start": 7.127,
+      "end": 7.504
+    },
+    {
+      "word": "kita",
+      "start": 7.504,
+      "end": 7.837
+    },
+    {
+      "word": "berkebun?!",
+      "start": 7.837,
+      "end": 8.38
+    },
+    {
+      "word": "Serius,",
+      "start": 8.88,
+      "end": 9.56
+    },
+    {
+      "word": "lo",
+      "start": 9.87,
+      "end": 10.051
+    },
+    {
+      "word": "tinggal",
+      "start": 10.051,
+      "end": 10.486
+    },
+    {
+      "word": "klik",
+      "start": 10.486,
+      "end": 10.715
+    },
+    {
+      "word": "ikon",
+      "start": 10.715,
+      "end": 11.078
+    },
+    {
+      "word": "Farm",
+      "start": 11.078,
+      "end": 11.307
+    },
+    {
+      "word": "Pals",
+      "start": 11.307,
+      "end": 11.536
+    },
+    {
+      "word": "di",
+      "start": 11.536,
+      "end": 11.717
+    },
+    {
+      "word": "lobi.",
+      "start": 11.717,
+      "end": 12.08
+    },
+    {
+      "word": "Kerjaan",
+      "start": 12.52,
+      "end": 12.96
+    },
+    {
+      "word": "lo",
+      "start": 12.96,
+      "end": 13.144
+    },
+    {
+      "word": "cuma",
+      "start": 13.144,
+      "end": 13.512
+    },
+    {
+      "word": "tanem",
+      "start": 13.512,
+      "end": 13.904
+    },
+    {
+      "word": "benih",
+      "start": 13.904,
+      "end": 14.296
+    },
+    {
+      "word": "kayak",
+      "start": 14.296,
+      "end": 14.688
+    },
+    {
+      "word": "cabai,",
+      "start": 14.688,
+      "end": 15.08
+    },
+    {
+      "word": "tomat,",
+      "start": 15.08,
+      "end": 15.472
+    },
+    {
+      "word": "atau",
+      "start": 15.472,
+      "end": 15.84
+    },
+    {
+      "word": "selada",
+      "start": 15.84,
+      "end": 16.392
+    },
+    {
+      "word": "air,",
+      "start": 16.392,
+      "end": 16.6
+    },
+    {
+      "word": "terus",
+      "start": 16.98,
+      "end": 17.292
+    },
+    {
+      "word": "rajin",
+      "start": 17.292,
+      "end": 17.603
+    },
+    {
+      "word": "siram",
+      "start": 17.603,
+      "end": 17.915
+    },
+    {
+      "word": "biar",
+      "start": 17.915,
+      "end": 18.1
+    },
+    {
+      "word": "panennya",
+      "start": 18.1,
+      "end": 18.577
+    },
+    {
+      "word": "makin",
+      "start": 18.577,
+      "end": 18.888
+    },
+    {
+      "word": "cepet.",
+      "start": 18.888,
+      "end": 19.2
+    },
+    {
+      "word": "Makin",
+      "start": 19.71,
+      "end": 20.04
+    },
+    {
+      "word": "sering",
+      "start": 20.04,
+      "end": 20.39
+    },
+    {
+      "word": "panen,",
+      "start": 20.39,
+      "end": 20.72
+    },
+    {
+      "word": "level",
+      "start": 20.83,
+      "end": 21.15
+    },
+    {
+      "word": "kebun",
+      "start": 21.15,
+      "end": 21.47
+    },
+    {
+      "word": "lo",
+      "start": 21.47,
+      "end": 21.62
+    },
+    {
+      "word": "bakal",
+      "start": 21.62,
+      "end": 21.94
+    },
+    {
+      "word": "naik.",
+      "start": 21.94,
+      "end": 22.13
+    },
+    {
+      "word": "Petak",
+      "start": 22.62,
+      "end": 22.97
+    },
+    {
+      "word": "baru",
+      "start": 22.97,
+      "end": 23.298
+    },
+    {
+      "word": "kebuka,",
+      "start": 23.298,
+      "end": 23.79
+    },
+    {
+      "word": "benih",
+      "start": 23.99,
+      "end": 24.375
+    },
+    {
+      "word": "makin",
+      "start": 24.375,
+      "end": 24.761
+    },
+    {
+      "word": "banyak,",
+      "start": 24.761,
+      "end": 25.17
+    },
+    {
+      "word": "dan",
+      "start": 25.27,
+      "end": 25.46
+    },
+    {
+      "word": "lo",
+      "start": 25.46,
+      "end": 25.629
+    },
+    {
+      "word": "bisa",
+      "start": 25.629,
+      "end": 25.965
+    },
+    {
+      "word": "dapet",
+      "start": 25.965,
+      "end": 26.324
+    },
+    {
+      "word": "tanaman",
+      "start": 26.324,
+      "end": 26.851
+    },
+    {
+      "word": "mutasi",
+      "start": 26.851,
+      "end": 27.356
+    },
+    {
+      "word": "yang",
+      "start": 27.356,
+      "end": 27.569
+    },
+    {
+      "word": "poinnya",
+      "start": 27.569,
+      "end": 27.972
+    },
+    {
+      "word": "jauh",
+      "start": 27.972,
+      "end": 28.185
+    },
+    {
+      "word": "lebih",
+      "start": 28.185,
+      "end": 28.543
+    },
+    {
+      "word": "gede.",
+      "start": 28.543,
+      "end": 28.88
+    },
+    {
+      "word": "Yang",
+      "start": 29.34,
+      "end": 29.532
+    },
+    {
+      "word": "paling",
+      "start": 29.532,
+      "end": 29.876
+    },
+    {
+      "word": "seru,",
+      "start": 29.876,
+      "end": 30.18
+    },
+    {
+      "word": "lo",
+      "start": 30.41,
+      "end": 30.549
+    },
+    {
+      "word": "bisa",
+      "start": 30.549,
+      "end": 30.827
+    },
+    {
+      "word": "mampir",
+      "start": 30.827,
+      "end": 31.142
+    },
+    {
+      "word": "ke",
+      "start": 31.142,
+      "end": 31.281
+    },
+    {
+      "word": "kebun",
+      "start": 31.281,
+      "end": 31.578
+    },
+    {
+      "word": "temen",
+      "start": 31.578,
+      "end": 31.875
+    },
+    {
+      "word": "lewat",
+      "start": 31.875,
+      "end": 32.171
+    },
+    {
+      "word": "papan",
+      "start": 32.171,
+      "end": 32.468
+    },
+    {
+      "word": "peringkat.",
+      "start": 32.468,
+      "end": 32.94
+    },
+    {
+      "word": "Bisa",
+      "start": 33.33,
+      "end": 33.623
+    },
+    {
+      "word": "bantu",
+      "start": 33.623,
+      "end": 33.935
+    },
+    {
+      "word": "pupuk",
+      "start": 33.935,
+      "end": 34.248
+    },
+    {
+      "word": "tanaman",
+      "start": 34.248,
+      "end": 34.706
+    },
+    {
+      "word": "mereka,",
+      "start": 34.706,
+      "end": 35.146
+    },
+    {
+      "word": "atau",
+      "start": 35.146,
+      "end": 35.439
+    },
+    {
+      "word": "iseng",
+      "start": 35.439,
+      "end": 35.751
+    },
+    {
+      "word": "nyolong",
+      "start": 35.751,
+      "end": 36.102
+    },
+    {
+      "word": "hasil",
+      "start": 36.102,
+      "end": 36.415
+    },
+    {
+      "word": "panen",
+      "start": 36.415,
+      "end": 36.727
+    },
+    {
+      "word": "yang",
+      "start": 36.727,
+      "end": 36.912
+    },
+    {
+      "word": "udah",
+      "start": 36.912,
+      "end": 37.205
+    },
+    {
+      "word": "siap,",
+      "start": 37.205,
+      "end": 37.39
+    },
+    {
+      "word": "sampai",
+      "start": 37.59,
+      "end": 37.943
+    },
+    {
+      "word": "20",
+      "start": 37.943,
+      "end": 38.598
+    },
+    {
+      "word": "kali.",
+      "start": 38.598,
+      "end": 38.91
+    },
+    {
+      "word": "Nah,",
+      "start": 39.35,
+      "end": 39.543
+    },
+    {
+      "word": "semua",
+      "start": 39.543,
+      "end": 39.906
+    },
+    {
+      "word": "koinnya",
+      "start": 39.906,
+      "end": 40.314
+    },
+    {
+      "word": "tinggal",
+      "start": 40.314,
+      "end": 40.722
+    },
+    {
+      "word": "ditukar",
+      "start": 40.722,
+      "end": 41.255
+    },
+    {
+      "word": "di",
+      "start": 41.255,
+      "end": 41.425
+    },
+    {
+      "word": "Toko",
+      "start": 41.425,
+      "end": 41.766
+    },
+    {
+      "word": "Event",
+      "start": 41.766,
+      "end": 42.129
+    },
+    {
+      "word": "Avatar.",
+      "start": 42.129,
+      "end": 42.64
+    },
+    {
+      "word": "Skin",
+      "start": 43.02,
+      "end": 43.206
+    },
+    {
+      "word": "Zilong",
+      "start": 43.206,
+      "end": 43.54
+    },
+    {
+      "word": "Aang",
+      "start": 43.54,
+      "end": 43.726
+    },
+    {
+      "word": "butuh",
+      "start": 43.726,
+      "end": 44.04
+    },
+    {
+      "word": "1.000",
+      "start": 44.04,
+      "end": 44.505
+    },
+    {
+      "word": "Friend",
+      "start": 44.505,
+      "end": 44.73
+    },
+    {
+      "word": "Coin,",
+      "start": 44.73,
+      "end": 44.916
+    },
+    {
+      "word": "dan",
+      "start": 44.916,
+      "end": 45.083
+    },
+    {
+      "word": "mulai",
+      "start": 45.083,
+      "end": 45.397
+    },
+    {
+      "word": "kebuka",
+      "start": 45.397,
+      "end": 45.839
+    },
+    {
+      "word": "tanggal",
+      "start": 45.839,
+      "end": 46.191
+    },
+    {
+      "word": "16",
+      "start": 46.191,
+      "end": 46.889
+    },
+    {
+      "word": "Desember.",
+      "start": 46.889,
+      "end": 47.37
+    },
+    {
+      "word": "Masih",
+      "start": 47.75,
+      "end": 48.097
+    },
+    {
+      "word": "ada",
+      "start": 48.097,
+      "end": 48.401
+    },
+    {
+      "word": "border,",
+      "start": 48.401,
+      "end": 48.77
+    },
+    {
+      "word": "efek",
+      "start": 48.97,
+      "end": 49.302
+    },
+    {
+      "word": "spawn,",
+      "start": 49.302,
+      "end": 49.534
+    },
+    {
+      "word": "sama",
+      "start": 49.534,
+      "end": 49.866
+    },
+    {
+      "word": "emote",
+      "start": 49.866,
+      "end": 50.342
+    },
+    {
+      "word": "gratis",
+      "start": 50.342,
+      "end": 50.718
+    },
+    {
+      "word": "juga.",
+      "start": 50.718,
+      "end": 51.05
+    },
+    {
+      "word": "Jangan",
+      "start": 51.46,
+      "end": 51.846
+    },
+    {
+      "word": "lupa,",
+      "start": 51.846,
+      "end": 52.187
+    },
+    {
+      "word": "sikat",
+      "start": 52.187,
+      "end": 52.55
+    },
+    {
+      "word": "quest",
+      "start": 52.55,
+      "end": 52.788
+    },
+    {
+      "word": "login",
+      "start": 52.788,
+      "end": 53.151
+    },
+    {
+      "word": "dan",
+      "start": 53.151,
+      "end": 53.344
+    },
+    {
+      "word": "quest",
+      "start": 53.344,
+      "end": 53.581
+    },
+    {
+      "word": "pertandingan",
+      "start": 53.581,
+      "end": 54.353
+    },
+    {
+      "word": "yang",
+      "start": 54.353,
+      "end": 54.568
+    },
+    {
+      "word": "reset",
+      "start": 54.568,
+      "end": 54.931
+    },
+    {
+      "word": "tiap",
+      "start": 54.931,
+      "end": 55.147
+    },
+    {
+      "word": "Jumat",
+      "start": 55.147,
+      "end": 55.51
+    },
+    {
+      "word": "biar",
+      "start": 55.61,
+      "end": 55.851
+    },
+    {
+      "word": "koin",
+      "start": 55.851,
+      "end": 56.092
+    },
+    {
+      "word": "lo",
+      "start": 56.092,
+      "end": 56.282
+    },
+    {
+      "word": "makin",
+      "start": 56.282,
+      "end": 56.689
+    },
+    {
+      "word": "ngebut.",
+      "start": 56.689,
+      "end": 57.12
+    },
+    {
+      "word": "Udah",
+      "start": 57.54,
+      "end": 57.783
+    },
+    {
+      "word": "kekumpul",
+      "start": 57.783,
+      "end": 58.179
+    },
+    {
+      "word": "berapa",
+      "start": 58.179,
+      "end": 58.543
+    },
+    {
+      "word": "nih?",
+      "start": 58.543,
+      "end": 58.68
+    },
+    {
+      "word": "Tulis",
+      "start": 58.97,
+      "end": 59.267
+    },
+    {
+      "word": "di",
+      "start": 59.267,
+      "end": 59.406
+    },
+    {
+      "word": "komentar!",
+      "start": 59.406,
+      "end": 59.86
+    }
+  ]
+}

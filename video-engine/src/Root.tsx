@@ -30,6 +30,21 @@ import {
   EPISODE_DURATION_FRAMES as AI_CURHAT_DURATION_FRAMES,
   EPISODE_FPS as AI_CURHAT_FPS,
 } from './episodes/BagaimanaJikaAIJadiTempatCurhat';
+import {
+  BagaimanaJikaInternetMati7Hari,
+  EPISODE_DURATION_FRAMES as INTERNET_MATI_DURATION_FRAMES,
+  EPISODE_FPS as INTERNET_MATI_FPS,
+} from './episodes/BagaimanaJikaInternetMati7Hari';
+import {
+  BagaimanaJikaSaldoRekeningDiAtasKepala,
+  EPISODE_DURATION_FRAMES as SALDO_DURATION_FRAMES,
+  EPISODE_FPS as SALDO_FPS,
+} from './episodes/BagaimanaJikaSaldoRekeningDiAtasKepala';
+import {
+  MlbbAvatarEvent,
+  EPISODE_DURATION_FRAMES as MLBB_AVATAR_DURATION_FRAMES,
+  EPISODE_FPS as MLBB_AVATAR_FPS,
+} from './event-gaming/MlbbAvatarEvent';
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -79,6 +94,30 @@ export const RemotionRoot: React.FC = () => {
         component={BagaimanaJikaAIJadiTempatCurhat}
         durationInFrames={AI_CURHAT_DURATION_FRAMES}
         fps={AI_CURHAT_FPS}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BagaimanaJikaInternetMati7Hari"
+        component={BagaimanaJikaInternetMati7Hari}
+        durationInFrames={INTERNET_MATI_DURATION_FRAMES}
+        fps={INTERNET_MATI_FPS}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BagaimanaJikaSaldoRekeningDiAtasKepala"
+        component={BagaimanaJikaSaldoRekeningDiAtasKepala}
+        durationInFrames={SALDO_DURATION_FRAMES}
+        fps={SALDO_FPS}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MlbbAvatarEvent"
+        component={MlbbAvatarEvent}
+        durationInFrames={MLBB_AVATAR_DURATION_FRAMES}
+        fps={MLBB_AVATAR_FPS}
         width={1080}
         height={1920}
       />

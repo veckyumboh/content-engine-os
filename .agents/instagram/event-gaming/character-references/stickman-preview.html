@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Opsi Karakter Stickman 2D — Event Gaming & MLBB</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    .stage-bg {
+      background:
+        radial-gradient(circle at 50% 35%, rgba(56, 189, 248, 0.16), transparent 62%),
+        radial-gradient(circle at 80% 80%, rgba(251, 191, 36, 0.12), transparent 55%),
+        linear-gradient(180deg, #0b0e17 0%, #111626 100%);
+    }
+    .stage-grid {
+      background-image:
+        linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    .reels-bg {
+      background:
+        radial-gradient(circle at 50% 42%, rgba(99, 102, 241, 0.32), transparent 55%),
+        radial-gradient(circle at 20% 75%, rgba(251, 191, 36, 0.22), transparent 50%),
+        linear-gradient(180deg, #070912 0%, #101528 45%, #070912 100%);
+    }
+    .subtitle-stroke {
+      -webkit-text-stroke: 2px rgba(0, 0, 0, 0.92);
+      paint-order: stroke fill;
+      text-shadow: 0 3px 10px rgba(0, 0, 0, 0.9);
+    }
+    .btn-active {
+      background-color: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .btn-idle {
+      background-color: var(--card);
+      color: var(--foreground);
+      border-color: var(--border);
+    }
+    .btn-idle:hover {
+      border-color: var(--primary);
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased min-h-screen p-4 sm:p-6">
+  <div class="max-w-5xl mx-auto space-y-5">
+    <!-- Header -->
+    <header class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 pb-4 border-b border-[var(--border)]">
+      <div>
+        <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)] mb-1">
+          <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Live 2D SVG Prototype • Remotion Ready
+        </div>
+        <h1 class="text-xl sm:text-2xl font-bold tracking-tight">Opsi Karakter Stickman 2D (MLBB &amp; Event Game)</h1>
+        <p class="text-xs sm:text-sm text-[var(--muted-foreground)] mt-1">
+          Semua karakter dibuat pakai vektor 2D animasi — nanti bisa otomatis <strong>lip-sync</strong>, berkedip, dan ganti ekspresi mengikuti timing audio VO di Remotion.
+        </p>
+      </div>
+      <!-- View Toggle -->
+      <div class="inline-flex rounded-lg border border-[var(--border)] p-1 bg-[var(--card)] self-start sm:self-auto shrink-0">
+        <button id="tab-grid" class="px-3 py-1.5 text-xs font-semibold rounded-md transition btn-active">
+          Bandingkan 4 Opsi
+        </button>
+        <button id="tab-reels" class="px-3 py-1.5 text-xs font-semibold rounded-md transition text-[var(--muted-foreground)]">
+          Simulasi Video 9:16
+        </button>
+      </div>
+    </header>
+
+    <!-- Global Expression & Pose Controls -->
+    <section class="flex flex-wrap items-center justify-between gap-3 bg-[var(--card)] border border-[var(--border)] rounded-xl p-3">
+      <div class="flex flex-wrap items-center gap-2">
+        <span class="text-xs font-semibold text-[var(--muted-foreground)] mr-1">Tes Pose &amp; Ekspresi:</span>
+        <button data-mood="talk" class="mood-btn px-3 py-1.5 rounded-lg border text-xs font-semibold transition btn-active">
+          Ngomong (Lip-Sync)
+        </button>
+        <button data-mood="point" class="mood-btn px-3 py-1.5 rounded-lg border text-xs font-semibold transition btn-idle">
+          Nunjuk Gameplay
+        </button>
+        <button data-mood="hype" class="mood-btn px-3 py-1.5 rounded-lg border text-xs font-semibold transition btn-idle">
+          Hype / Skin Gratis!
+        </button>
+        <button data-mood="salt" class="mood-btn px-3 py-1.5 rounded-lg border text-xs font-semibold transition btn-idle">
+          Kesel / Dark System
+        </button>
+      </div>
+      <label class="inline-flex items-center gap-2 text-xs text-[var(--muted-foreground)] cursor-pointer select-none">
+        <input id="toggle-lipsync" type="checkbox" checked class="accent-[var(--primary)] w-3.5 h-3.5" />
+        <span>Animasi Bicara Aktif</span>
+      </label>
+    </section>
+
+    <!-- VIEW 1: 4 CHARACTERS GRID -->
+    <main id="view-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <!-- Cards injected by JS -->
+    </main>
+
+    <!-- VIEW 2: 9:16 REELS SIMULATOR -->
+    <section id="view-reels" class="hidden grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+      <!-- Phone Preview -->
+      <div class="lg:col-span-5 flex justify-center">
+        <div class="w-[310px] sm:w-[340px] aspect-[9/16] rounded-[28px] border-4 border-[#1e2538] reels-bg relative overflow-hidden shadow-2xl select-none">
+          <!-- Safe zone subtle top indicator -->
+          <div class="absolute top-3 left-0 right-0 flex justify-center pointer-events-none">
+            <div class="px-2.5 py-0.5 rounded-full bg-black/45 border border-white/10 text-[12px] text-white/70 font-medium">
+              Preview Layout Reels 9:16
+            </div>
+          </div>
+
+          <!-- Character Layer inside Reels -->
+          <div id="reels-char-slot" class="absolute transition-all duration-300 pointer-events-none flex items-center justify-center">
+            <!-- Active stickman SVG rendered here -->
+          </div>
+
+          <!-- Optional Hook Text when layout = side -->
+          <div id="reels-hook-text" class="hidden absolute top-[12%] right-4 w-[52%] text-left pointer-events-none">
+            <div class="text-[12px] font-bold uppercase tracking-wider text-amber-400">MLBB EVENT GUIDE</div>
+            <div class="text-base font-extrabold text-white leading-tight mt-0.5 drop-shadow">
+              Skin Gratis 0 Diamond?! Begini Cara Cepatnya
+            </div>
+          </div>
+
+          <!-- Gameplay Window (Matches MlbbAvatarEvent.tsx middle slot) -->
+          <div id="reels-gameplay" class="absolute left-0 right-0 top-[35%] h-[28%] bg-[#0c1222] border-y border-white/15 overflow-hidden shadow-2xl">
+            <!-- Stylized MLBB Event UI Mockup -->
+            <div class="w-full h-full relative p-3 flex flex-col justify-between bg-gradient-to-br from-[#1b2954] via-[#131d3d] to-[#261845]">
+              <div class="flex items-center justify-between">
+                <span class="px-2 py-0.5 rounded bg-amber-400 text-slate-950 text-[12px] font-extrabold">EVENT KOLAB MLBB</span>
+                <span class="text-[12px] text-cyan-300 font-bold">1.000 Koin</span>
+              </div>
+              <div class="flex items-center gap-2.5 my-1">
+                <div class="w-12 h-12 rounded-lg bg-gradient-to-br from-amber-400 to-orange-500 flex items-center justify-center text-slate-950 font-black text-sm shadow">
+                  SKIN
+                </div>
+                <div class="min-w-0 flex-1">
+                  <div class="text-xs font-extrabold text-white truncate">Misi Harian &amp; Tukar Koin</div>
+                  <div class="w-full h-2 bg-black/50 rounded-full mt-1.5 overflow-hidden">
+                    <div id="mock-progress" class="h-full bg-gradient-to-r from-cyan-400 to-amber-400 rounded-full" style="width: 72%"></div>
+                  </div>
+                  <div class="text-[12px] text-slate-300 mt-1">Gratis tanpa gacha diamond</div>
+                </div>
+              </div>
+              <div class="flex gap-1.5">
+                <div class="flex-1 h-4 rounded bg-white/10"></div>
+                <div class="flex-1 h-4 rounded bg-cyan-400/25 border border-cyan-300/40"></div>
+                <div class="flex-1 h-4 rounded bg-white/10"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Karaoke Subtitles (Matches MlbbAvatarEvent.tsx) -->
+          <div class="absolute left-4 right-4 top-[67%] text-center pointer-events-none">
+            <div id="reels-subtitle" class="text-lg font-extrabold leading-snug text-white subtitle-stroke">
+              Moonton lagi bagiin <span class="text-amber-400">skin gratis</span> nih!
+            </div>
+          </div>
+
+          <!-- Bottom Reels Safe Zone Hint -->
+          <div class="absolute bottom-3 left-4 right-14 pointer-events-none opacity-60">
+            <div class="text-[12px] font-bold text-white">@akun.gaming</div>
+            <div class="text-[12px] text-white/80 truncate">Tips cepet klaim event MLBB tanpa top up...</div>
+          </div>
+          <!-- Right side fake TikTok/Reels icons -->
+          <div class="absolute right-2.5 bottom-10 flex flex-col gap-3 opacity-55 pointer-events-none">
+            <div class="w-7 h-7 rounded-full bg-white/20"></div>
+            <div class="w-7 h-7 rounded-full bg-white/20"></div>
+            <div class="w-7 h-7 rounded-full bg-white/20"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Simulator Controls -->
+      <div class="lg:col-span-7 space-y-4">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+          <h2 class="text-sm font-bold">1. Pilih Karakter untuk Dicoba di Frame</h2>
+          <div id="reels-char-picker" class="grid grid-cols-2 gap-2"></div>
+        </div>
+
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+          <h2 class="text-sm font-bold">2. Posisi Karakter di Video 9:16</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+            <button data-pos="top-center" class="pos-btn px-3 py-2 rounded-lg border text-xs font-semibold transition btn-active">
+              Atas Tengah (Fokus Host)
+            </button>
+            <button data-pos="top-left" class="pos-btn px-3 py-2 rounded-lg border text-xs font-semibold transition btn-idle">
+              Atas Kiri + Judul Hook
+            </button>
+            <button data-pos="corner" class="pos-btn px-3 py-2 rounded-lg border text-xs font-semibold transition btn-idle">
+              Nongol di Pojok Gameplay
+            </button>
+          </div>
+          <p class="text-xs text-[var(--muted-foreground)]">
+            Posisi <strong>Atas Tengah</strong> paling clean dan cocok dengan layout <code>MlbbAvatarEvent.tsx</code> yang sekarang (area atas kosong, gameplay di tengah, subtitle di bawah).
+          </p>
+        </div>
+
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-2">
+          <h2 class="text-sm font-bold">Kenapa Stickman 2D SVG Cocok untuk Workflow Remotion?</h2>
+          <ul class="text-xs text-[var(--muted-foreground)] space-y-1.5 list-disc pl-4">
+            <li><strong>Auto Lip-Sync 100% Gratis:</strong> Mulut karakter otomatis buka-tutup persis mengikuti file <code>timings.json</code> dari audio VO — tanpa edit manual frame-by-frame.</li>
+            <li><strong>Ganti Ekspresi per Detik:</strong> Tinggal tulis di script beat mana dia <code>talk</code>, <code>point</code>, <code>hype</code>, atau <code>salt</code>.</li>
+            <li><strong>Sticker Outline Tebal:</strong> Tetap tajam dan jelas di atas background gameplay MLBB yang ramai warna.</li>
+            <li><strong>Bisa Mix &amp; Match:</strong> Suka headset Opsi 1 tapi mau topi Opsi 2 atau pointer Opsi 3? Semua elemennya modular!</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const CHARACTERS = [
+      {
+        id: 'bangpro',
+        num: 'Opsi 1',
+        name: 'Bang Pro',
+        subtitle: 'Neon Gamer Stickman (Headset + Mic)',
+        badge: 'Paling Serbaguna',
+        accent: '#38BDF8',
+        accent2: '#FBBF24',
+        vibe: 'Clean, modern, langsung kebaca sebagai host gaming. Mic di headset ikut nyala halus pas lagi ngomong.',
+        bestFor: 'Breakdown event MLBB, patch notes, tips rank, tutorial klaim skin.'
+      },
+      {
+        id: 'bocil',
+        num: 'Opsi 2',
+        name: 'Bocil Mabar',
+        subtitle: 'Comic Doodle Stickman (Topi Terbalik + Hoodie)',
+        badge: 'Paling Kocak & Relate',
+        accent: '#FBBF24',
+        accent2: '#FB7185',
+        vibe: 'Gaya komik/storytime yang ekspresif banget — mata gede, topi terbalik, reaksi lebay pas bahas gacha atau skin gratis.',
+        bestFor: 'Konten santai, komentar kocak, curhat dark system, hook viral TikTok.'
+      },
+      {
+        id: 'coach',
+        num: 'Opsi 3',
+        name: 'Coach Stick',
+        subtitle: 'Analyst Stickman (Kacamata + Pointer)',
+        badge: 'Paling Kredibel & Rapi',
+        accent: '#34D399',
+        accent2: '#FBBF24',
+        vibe: 'Tampil cerdas & sedikit deadpan pakai kacamata mengkilap + tongkat pointer buat nunjuk langsung ke layar event.',
+        bestFor: 'Hitung-hitungan koin event, cara tercepat selesaiin misi, analisa meta/item.'
+      },
+      {
+        id: 'assassin',
+        num: 'Opsi 4',
+        name: 'Hype Assassin',
+        subtitle: 'Action Stickman (Syal Melambai + Aura)',
+        badge: 'Paling Ikonik & Hype',
+        accent: '#F97316',
+        accent2: '#A855F7',
+        vibe: 'Terinspirasi stickman action ala Alan Becker — syal/headband terus melambai hidup dan warna mata berubah sesuai emosi.',
+        bestFor: 'Event kolaborasi besar (Avatar, Anime), pengumuman skin epic, branding kuat.'
+      }
+    ];
+
+    const SUBTITLE_LINES = [
+      ['Moonton', 'lagi', 'bagiin', 'skin', 'gratis', 'nih!'],
+      ['Cukup', 'kumpulin', '1.000', 'koin', 'dari', 'misi'],
+      ['Nggak', 'perlu', 'top', 'up', 'sama', 'sekali!'],
+      ['Jangan', 'lupa', 'reset', 'quest', 'tiap', 'Jumat!']
+    ];
+
+    const state = {
+      view: 'grid',
+      mood: 'talk',
+      lipsync: true,
+      selectedChar: 'bangpro',
+      position: 'top-center'
+    };
+
+    // Build reusable SVG string for a character given animation tick parameters
+    function renderStickmanSVG(charId, mood, t, mouthOpen, blink) {
+      const talkAmp = (mood === 'talk' || mood === 'point') ? (mouthOpen > 0 ? 1 : 0.25) : (mood === 'hype' ? 1.2 : 0.4);
+      const bobY = mood === 'hype'
+        ? Math.abs(Math.sin(t * 7.5)) * -11
+        : mood === 'salt'
+          ? Math.sin(t * 14) * 1.8
+          : Math.sin(t * 3.2) * 3.5 - (mouthOpen > 1 ? 2.5 : 0);
+
+      const headTilt = mood === 'point'
+        ? 7 + Math.sin(t * 4) * 2
+        : mood === 'hype'
+          ? Math.sin(t * 6) * 5
+          : mood === 'salt'
+            ? -8 + Math.sin(t * 12) * 2
+            : Math.sin(t * 2.5) * 3.5;
+
+      const armWave = Math.sin(t * 7.5) * 10 * talkAmp;
+      const scarfWave1 = Math.sin(t * 5.2) * 11;
+      const scarfWave2 = Math.cos(t * 4.6) * 9;
+
+      // Mouth renderer
+      function drawMouth(cx, cy, color = '#0B0D14') {
+        if (mood === 'salt') {
+          return `<path d="M${cx - 14} ${cy + 5} L${cx - 7} ${cy - 1} L${cx} ${cy + 5} L${cx + 7} ${cy - 1} L${cx + 14} ${cy + 5}" stroke="${color}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`;
+        }
+        if (mood === 'hype') {
+          const ry = 10 + (mouthOpen % 2) * 3;
+          return `
+            <path d="M${cx - 15} ${cy - 4} Q${cx} ${cy - 7} ${cx + 15} ${cy - 4} Q${cx + 13} ${cy + ry + 5} ${cx} ${cy + ry + 5} Q${cx - 13} ${cy + ry + 5} ${cx - 15} ${cy - 4} Z" fill="${color}" stroke="${color}" stroke-width="2.5"/>
+            <ellipse cx="${cx}" cy="${cy + ry}" rx="7" ry="3.5" fill="#FB7185"/>
+          `;
+        }
+        // Talk / Point visemes
+        if (mouthOpen === 0) {
+          return `<path d="M${cx - 11} ${cy + 1} Q${cx} ${cy + 7} ${cx + 11} ${cy}" stroke="${color}" stroke-width="4" stroke-linecap="round" fill="none"/>`;
+        }
+        if (mouthOpen === 1) {
+          return `<ellipse cx="${cx}" cy="${cy + 2}" rx="7" ry="5" fill="${color}"/>`;
+        }
+        if (mouthOpen === 2) {
+          return `
+            <path d="M${cx - 13} ${cy - 2} Q${cx} ${cy - 4} ${cx + 13} ${cy - 2} Q${cx + 11} ${cy + 11} ${cx} ${cy + 11} Q${cx - 11} ${cy + 11} ${cx - 13} ${cy - 2} Z" fill="${color}"/>
+            <ellipse cx="${cx}" cy="${cy + 7.5}" rx="5.5" ry="2.5" fill="#FB7185"/>
+          `;
+        }
+        return `<ellipse cx="${cx}" cy="${cy + 2}" rx="11" ry="6.5" fill="${color}"/>`;
+      }
+
+      // Helper: sticker stroke path (thick dark halo + crisp foreground)
+      function stickLine(d, fg = '#FFFFFF', fgWidth = 8.5, haloWidth = 17) {
+        return `
+          <path d="${d}" stroke="#090B14" stroke-width="${haloWidth}" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <path d="${d}" stroke="${fg}" stroke-width="${fgWidth}" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        `;
+      }
+
+      // Floating mood FX
+      function moodFX(accent) {
+        if (mood === 'hype') {
+          const pop = Math.sin(t * 8) * 4;
+          return `
+            <g transform="translate(0, ${pop.toFixed(1)})">
+              <path d="M52 54 L66 74 M42 84 L60 90 M228 54 L214 74 M238 84 L220 90" stroke="${accent}" stroke-width="4.5" stroke-linecap="round"/>
+              <text x="206" y="54" fill="#FBBF24" stroke="#090B14" stroke-width="4" paint-order="stroke" font-size="22" font-weight="900">GG!</text>
+              <path d="M58 118 L63 106 L68 118 L80 123 L68 128 L63 140 L58 128 L46 123 Z" fill="#FBBF24" stroke="#090B14" stroke-width="2.5"/>
+            </g>
+          `;
+        }
+        if (mood === 'salt') {
+          const pulse = 1 + Math.sin(t * 12) * 0.1;
+          return `
+            <g transform="translate(204, 62) scale(${pulse.toFixed(2)})">
+              <path d="M-12 -4 Q-4 -4 -4 -12 M4 -12 Q4 -4 12 -4 M12 4 Q4 4 4 12 M-4 12 Q-4 4 -12 4" stroke="#EF4444" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+            </g>
+            <path d="M62 84 Q54 96 62 104 Q70 96 62 84 Z" fill="#38BDF8" stroke="#090B14" stroke-width="3"/>
+          `;
+        }
+        if (mood === 'point') {
+          const bounceArrow = Math.sin(t * 7) * 5;
+          return `
+            <g transform="translate(0, ${bounceArrow.toFixed(1)})">
+              <path d="M196 226 L196 254 M186 244 L196 256 L206 244" stroke="#FBBF24" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            </g>
+          `;
+        }
+        // Subtle sound waves while talking
+        if (mouthOpen > 0) {
+          return `
+            <g opacity="0.85">
+              <path d="M214 108 Q224 118 214 128" stroke="${accent}" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+              <path d="M225 100 Q239 118 225 136" stroke="${accent}" stroke-width="3.5" stroke-linecap="round" fill="none" opacity="0.6"/>
+            </g>
+          `;
+        }
+        return '';
+      }
+
+      // ============================================================
+      // 1. BANG PRO — Neon Gamer Stickman (Headset + Mic)
+      // ============================================================
+      if (charId === 'bangpro') {
+        const leftArm = mood === 'hype'
+          ? `M124 174 Q92 146 74 102`
+          : mood === 'salt'
+            ? `M124 174 Q88 162 104 120`
+            : mood === 'point'
+              ? `M124 174 Q96 196 104 226`
+              : `M124 174 Q94 ${188 + armWave * 0.5} 82 ${162 - armWave}`;
+
+        const rightArm = mood === 'hype'
+          ? `M156 174 Q188 146 206 102`
+          : mood === 'salt'
+            ? `M156 174 Q194 186 198 152`
+            : mood === 'point'
+              ? `M156 174 Q188 202 194 236`
+              : `M156 174 Q190 ${182 - armWave * 0.5} 204 ${156 + armWave * 0.8}`;
+
+        const eyeH = blink && mood !== 'hype' && mood !== 'salt' ? 1.5 : 7.5;
+        const micGlow = mouthOpen > 0 ? '#38BDF8' : '#64748B';
+
+        return `
+          <svg viewBox="0 0 280 280" class="w-full h-full overflow-visible">
+            ${moodFX('#38BDF8')}
+            <g transform="translate(0, ${bobY.toFixed(1)})">
+              <!-- Ground subtle shadow -->
+              <ellipse cx="140" cy="264" rx="52" ry="8" fill="#000000" opacity="0.38"/>
+              <!-- Legs -->
+              ${stickLine('M132 232 L120 262')}
+              ${stickLine('M148 232 L162 262')}
+              <!-- Arms -->
+              ${stickLine(leftArm)}
+              ${stickLine(rightArm)}
+              <!-- Torso (sleek gamer vest silhouette) -->
+              <path d="M122 162 C122 156, 158 156, 158 162 L163 230 C163 236, 117 236, 117 230 Z" fill="#1E293B" stroke="#090B14" stroke-width="11" stroke-linejoin="round"/>
+              <path d="M122 162 C122 156, 158 156, 158 162 L163 230 C163 236, 117 236, 117 230 Z" fill="#1E293B" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>
+              <path d="M132 166 L140 182 L148 166" stroke="#38BDF8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <line x1="140" y1="184" x2="140" y2="224" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+
+              <!-- Head + Headset -->
+              <g transform="rotate(${headTilt.toFixed(1)} 140 148)">
+                <!-- Headset band -->
+                <path d="M90 108 C88 54, 192 54, 190 108" stroke="#090B14" stroke-width="16" stroke-linecap="round" fill="none"/>
+                <path d="M90 108 C88 54, 192 54, 190 108" stroke="#334155" stroke-width="9" stroke-linecap="round" fill="none"/>
+                <path d="M108 69 Q140 57 172 69" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+
+                <!-- Head circle -->
+                <circle cx="140" cy="112" r="45" fill="#FFFFFF" stroke="#090B14" stroke-width="10"/>
+                <circle cx="140" cy="112" r="45" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2"/>
+
+                <!-- Ear cups -->
+                <rect x="82" y="96" width="16" height="34" rx="8" fill="#1E293B" stroke="#090B14" stroke-width="5"/>
+                <rect x="86" y="103" width="6" height="20" rx="3" fill="#38BDF8"/>
+                <rect x="182" y="96" width="16" height="34" rx="8" fill="#1E293B" stroke="#090B14" stroke-width="5"/>
+                <rect x="188" y="103" width="6" height="20" rx="3" fill="#38BDF8"/>
+
+                <!-- Eyes -->
+                ${mood === 'hype' ? `
+                  <circle cx="124" cy="106" r="10" fill="#FFFFFF" stroke="#090B14" stroke-width="4"/>
+                  <circle cx="124" cy="106" r="4.5" fill="#090B14"/>
+                  <circle cx="126" cy="103" r="2" fill="#FFFFFF"/>
+                  <circle cx="156" cy="106" r="10" fill="#FFFFFF" stroke="#090B14" stroke-width="4"/>
+                  <circle cx="156" cy="106" r="4.5" fill="#090B14"/>
+                  <circle cx="158" cy="103" r="2" fill="#FFFFFF"/>
+                ` : mood === 'salt' ? `
+                  <line x1="114" y1="95" x2="133" y2="103" stroke="#090B14" stroke-width="5" stroke-linecap="round"/>
+                  <line x1="166" y1="95" x2="147" y2="103" stroke="#090B14" stroke-width="5" stroke-linecap="round"/>
+                  <circle cx="124" cy="109" r="5" fill="#090B14"/>
+                  <circle cx="156" cy="109" r="5" fill="#090B14"/>
+                ` : `
+                  <path d="M114 93 Q124 88 133 93" stroke="#090B14" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+                  <path d="M147 93 Q156 88 166 93" stroke="#090B14" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+                  <ellipse cx="124" cy="107" rx="5.5" ry="${eyeH}" fill="#090B14"/>
+                  <ellipse cx="156" cy="107" rx="5.5" ry="${eyeH}" fill="#090B14"/>
+                `}
+
+                <!-- Mouth -->
+                ${drawMouth(140, 129)}
+
+                <!-- Boom Mic -->
+                <path d="M90 124 Q102 142 126 138" stroke="#090B14" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+                <ellipse cx="127" cy="138" rx="6.5" ry="4.5" fill="#0F172A" stroke="#090B14" stroke-width="2.5"/>
+                <circle cx="129" cy="138" r="2.2" fill="${micGlow}"/>
+              </g>
+            </g>
+          </svg>
+        `;
+      }
+
+      // ============================================================
+      // 2. BOCIL MABAR — Comic Doodle Stickman (Backwards Cap + Hoodie)
+      // ============================================================
+      if (charId === 'bocil') {
+        const leftArm = mood === 'hype'
+          ? `M112 182 Q78 152 68 98`
+          : mood === 'salt'
+            ? `M112 182 Q82 146 112 118`
+            : mood === 'point'
+              ? `M112 182 Q86 204 94 232`
+              : `M112 182 Q82 ${198 + armWave * 0.6} 76 ${164 - armWave}`;
+
+        const rightArm = mood === 'hype'
+          ? `M168 182 Q202 152 212 98`
+          : mood === 'salt'
+            ? `M168 182 Q206 168 202 132`
+            : mood === 'point'
+              ? `M168 182 Q196 208 198 240`
+              : `M168 182 Q198 ${192 - armWave * 0.6} 210 ${160 + armWave}`;
+
+        const eyeH = blink && mood !== 'hype' && mood !== 'salt' ? 1.5 : 10;
+
+        return `
+          <svg viewBox="0 0 280 280" class="w-full h-full overflow-visible">
+            ${moodFX('#FBBF24')}
+            <g transform="translate(0, ${bobY.toFixed(1)})">
+              <ellipse cx="140" cy="264" rx="58" ry="8" fill="#000000" opacity="0.38"/>
+              <!-- Stick Legs -->
+              ${stickLine('M126 234 L118 262', '#FFFBF0', 8, 16)}
+              ${stickLine('M154 234 L164 262', '#FFFBF0', 8, 16)}
+              <!-- Stick Arms -->
+              ${stickLine(leftArm, '#FFFBF0', 8, 16)}
+              ${stickLine(rightArm, '#FFFBF0', 8, 16)}
+
+              <!-- Oversized Doodle Hoodie -->
+              <path d="M108 172 C106 158, 174 158, 172 172 L178 232 C178 240, 102 240, 102 232 Z" fill="#FFFBF0" stroke="#090B14" stroke-width="10" stroke-linejoin="round"/>
+              <!-- Hoodie drawstrings + pocket -->
+              <path d="M126 164 Q140 176 154 164" stroke="#090B14" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+              <path d="M132 170 L130 194 M148 170 L150 192" stroke="#FBBF24" stroke-width="4" stroke-linecap="round"/>
+              <path d="M118 214 Q140 206 162 214 L158 232 L122 232 Z" fill="#F1EADF" stroke="#090B14" stroke-width="3.5" stroke-linejoin="round"/>
+
+              <!-- Head + Backwards Cap -->
+              <g transform="rotate(${headTilt.toFixed(1)} 140 152)">
+                <!-- Slightly chunky comic head -->
+                <ellipse cx="140" cy="116" rx="48" ry="45" fill="#FFFBF0" stroke="#090B14" stroke-width="9.5"/>
+
+                <!-- Backwards Snapback Cap -->
+                <path d="M92 104 C92 64, 186 64, 186 102 Z" fill="#FBBF24" stroke="#090B14" stroke-width="6" stroke-linejoin="round"/>
+                <!-- Cap brim sticking out to the right -->
+                <path d="M174 96 L214 94 C220 94, 220 105, 212 106 L176 106 Z" fill="#D97706" stroke="#090B14" stroke-width="5.5" stroke-linejoin="round"/>
+                <circle cx="139" cy="69" r="5" fill="#090B14"/>
+                <!-- Cute comic cheek blush -->
+                <ellipse cx="106" cy="126" rx="7" ry="4" fill="#FB7185" opacity="0.5"/>
+                <ellipse cx="174" cy="126" rx="7" ry="4" fill="#FB7185" opacity="0.5"/>
+
+                <!-- Big Expressive Comic Eyes -->
+                ${mood === 'hype' ? `
+                  <circle cx="122" cy="115" r="13" fill="#FFFFFF" stroke="#090B14" stroke-width="4.5"/>
+                  <path d="M122 108 L124.5 113.5 L130 115 L124.5 116.5 L122 122 L119.5 116.5 L114 115 L119.5 113.5 Z" fill="#F59E0B"/>
+                  <circle cx="158" cy="115" r="13" fill="#FFFFFF" stroke="#090B14" stroke-width="4.5"/>
+                  <path d="M158 108 L160.5 113.5 L166 115 L160.5 116.5 L158 122 L155.5 116.5 L150 115 L155.5 113.5 Z" fill="#F59E0B"/>
+                ` : mood === 'salt' ? `
+                  <path d="M108 106 L134 114" stroke="#090B14" stroke-width="5.5" stroke-linecap="round"/>
+                  <path d="M172 106 L146 114" stroke="#090B14" stroke-width="5.5" stroke-linecap="round"/>
+                  <circle cx="122" cy="120" r="5.5" fill="#090B14"/>
+                  <circle cx="158" cy="120" r="5.5" fill="#090B14"/>
+                ` : `
+                  <ellipse cx="122" cy="115" rx="9" ry="${eyeH}" fill="#FFFFFF" stroke="#090B14" stroke-width="4"/>
+                  ${!blink ? `<circle cx="124" cy="116" r="4.2" fill="#090B14"/>` : ''}
+                  <ellipse cx="158" cy="115" rx="9" ry="${eyeH}" fill="#FFFFFF" stroke="#090B14" stroke-width="4"/>
+                  ${!blink ? `<circle cx="160" cy="116" r="4.2" fill="#090B14"/>` : ''}
+                `}
+
+                <!-- Mouth -->
+                ${drawMouth(140, 138)}
+              </g>
+            </g>
+          </svg>
+        `;
+      }
+
+      // ============================================================
+      // 3. COACH STICK — Sharp Analyst Stickman (Glasses + Pointer)
+      // ============================================================
+      if (charId === 'coach') {
+        const leftArm = mood === 'hype'
+          ? `M126 172 Q94 148 80 102`
+          : mood === 'salt'
+            ? `M126 172 Q94 188 104 214`
+            : `M126 172 Q98 196 116 218`;
+
+        const rightArm = mood === 'hype'
+          ? `M154 172 Q188 144 202 104`
+          : mood === 'salt'
+            ? `M154 172 Q186 154 174 118`
+            : mood === 'point'
+              ? `M154 172 Q184 198 192 224`
+              : `M154 172 Q188 ${178 - armWave * 0.5} 198 ${150 + armWave * 0.7}`;
+
+        // Pointer stick attached to right hand
+        const pointerLine = mood === 'point'
+          ? `<line x1="190" y1="222" x2="218" y2="256" stroke="#34D399" stroke-width="5.5" stroke-linecap="round"/><circle cx="219" cy="257" r="6" fill="#FBBF24" stroke="#090B14" stroke-width="2.5"/>`
+          : mood === 'talk'
+            ? `<line x1="198" y1="${(150 + armWave * 0.7).toFixed(1)}" x2="234" y2="${(118 + armWave * 1.1).toFixed(1)}" stroke="#34D399" stroke-width="5" stroke-linecap="round"/><circle cx="235" cy="${(117 + armWave * 1.1).toFixed(1)}" r="5" fill="#FBBF24" stroke="#090B14" stroke-width="2"/>`
+            : '';
+
+        const glintOpacity = (Math.sin(t * 2.2) > 0.65 || mood === 'hype') ? 0.95 : 0.28;
+
+        return `
+          <svg viewBox="0 0 280 280" class="w-full h-full overflow-visible">
+            ${moodFX('#34D399')}
+            <g transform="translate(0, ${bobY.toFixed(1)})">
+              <ellipse cx="140" cy="264" rx="48" ry="8" fill="#000000" opacity="0.38"/>
+              <!-- Crisp Legs -->
+              ${stickLine('M133 230 L124 262', '#F8FAFC', 8, 16)}
+              ${stickLine('M147 230 L158 262', '#F8FAFC', 8, 16)}
+              <!-- Arms -->
+              ${stickLine(leftArm, '#F8FAFC', 8, 16)}
+              ${stickLine(rightArm, '#F8FAFC', 8, 16)}
+              <!-- Pointer Stick -->
+              ${pointerLine}
+
+              <!-- Sleek Coach Torso + Tie/Lanyard -->
+              ${stickLine('M140 156 L140 230', '#F8FAFC', 12, 22)}
+              <!-- Sharp blazer shoulders -->
+              <path d="M118 166 Q140 154 162 166 L154 228 L126 228 Z" fill="#0F172A" stroke="#090B14" stroke-width="9" stroke-linejoin="round"/>
+              <path d="M118 166 Q140 154 162 166 L154 228 L126 228 Z" fill="#0F172A" stroke="#F8FAFC" stroke-width="4" stroke-linejoin="round"/>
+              <!-- Emerald Coach Tie -->
+              <path d="M135 162 L145 162 L143 204 L140 212 L137 204 Z" fill="#34D399"/>
+
+              <!-- Head + Iconic Glasses -->
+              <g transform="rotate(${headTilt.toFixed(1)} 140 148)">
+                <circle cx="140" cy="110" r="44" fill="#F8FAFC" stroke="#090B14" stroke-width="9.5"/>
+                <!-- Neat hair cowlick -->
+                <path d="M126 67 Q138 52 152 66" stroke="#090B14" stroke-width="6.5" stroke-linecap="round" fill="none"/>
+                <path d="M142 66 Q155 56 164 69" stroke="#090B14" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+
+                <!-- Rectangular Analyst Glasses -->
+                <rect x="103" y="96" width="32" height="22" rx="5" fill="#0F172A" fill-opacity="0.12" stroke="#090B14" stroke-width="5"/>
+                <rect x="145" y="96" width="32" height="22" rx="5" fill="#0F172A" fill-opacity="0.12" stroke="#090B14" stroke-width="5"/>
+                <line x1="135" y1="106" x2="145" y2="106" stroke="#090B14" stroke-width="5"/>
+                <!-- Lens glint -->
+                <g opacity="${glintOpacity}">
+                  <line x1="109" y1="113" x2="118" y2="100" stroke="#34D399" stroke-width="3.5" stroke-linecap="round"/>
+                  <line x1="151" y1="113" x2="160" y2="100" stroke="#34D399" stroke-width="3.5" stroke-linecap="round"/>
+                </g>
+
+                <!-- Eyes behind glasses -->
+                ${mood === 'hype' ? `
+                  <circle cx="119" cy="107" r="5" fill="#090B14"/>
+                  <circle cx="161" cy="107" r="5" fill="#090B14"/>
+                ` : mood === 'salt' ? `
+                  <line x1="107" y1="90" x2="132" y2="95" stroke="#090B14" stroke-width="4.5" stroke-linecap="round"/>
+                  <line x1="173" y1="90" x2="148" y2="95" stroke="#090B14" stroke-width="4.5" stroke-linecap="round"/>
+                  <circle cx="119" cy="109" r="4" fill="#090B14"/>
+                  <circle cx="161" cy="109" r="4" fill="#090B14"/>
+                ` : blink ? `
+                  <line x1="112" y1="108" x2="126" y2="108" stroke="#090B14" stroke-width="4" stroke-linecap="round"/>
+                  <line x1="154" y1="108" x2="168" y2="108" stroke="#090B14" stroke-width="4" stroke-linecap="round"/>
+                ` : `
+                  <circle cx="120" cy="108" r="4.2" fill="#090B14"/>
+                  <circle cx="162" cy="108" r="4.2" fill="#090B14"/>
+                  <!-- Smart half-lid line -->
+                  <line x1="109" y1="103" x2="129" y2="103" stroke="#090B14" stroke-width="3"/>
+                  <line x1="151" y1="103" x2="171" y2="103" stroke="#090B14" stroke-width="3"/>
+                `}
+
+                <!-- Mouth -->
+                ${drawMouth(140, 132)}
+              </g>
+            </g>
+          </svg>
+        `;
+      }
+
+      // ============================================================
+      // 4. HYPE ASSASSIN — Action Stickman (Flowing Scarf + Glowing Eyes)
+      // ============================================================
+      const eyeColor = mood === 'hype' ? '#FBBF24' : mood === 'salt' ? '#EF4444' : '#38BDF8';
+      const scarfColor = mood === 'hype' ? '#FBBF24' : '#F97316';
+
+      const leftArm = mood === 'hype'
+        ? `M132 170 Q94 142 74 96`
+        : mood === 'salt'
+          ? `M132 170 Q92 176 86 146`
+          : mood === 'point'
+            ? `M132 170 Q96 190 98 220`
+            : `M132 170 Q96 ${186 + armWave * 0.6} 84 ${156 - armWave}`;
+
+      const rightArm = mood === 'hype'
+        ? `M148 170 Q190 140 208 94`
+        : mood === 'salt'
+          ? `M148 170 Q192 174 198 144`
+          : mood === 'point'
+            ? `M148 170 Q186 196 196 234`
+            : `M148 170 Q190 ${180 - armWave * 0.6} 204 ${150 + armWave}`;
+
+      return `
+        <svg viewBox="0 0 280 280" class="w-full h-full overflow-visible">
+          ${moodFX(scarfColor)}
+          <g transform="translate(0, ${bobY.toFixed(1)})">
+            <ellipse cx="140" cy="264" rx="54" ry="8" fill="#000000" opacity="0.38"/>
+
+            <!-- Flowing Animated Scarf Tails (behind body) -->
+            <path d="M126 158 Q86 ${168 + scarfWave1} 44 ${152 - scarfWave2} Q76 ${184 + scarfWave1 * 0.6} 122 170 Z" fill="${scarfColor}" stroke="#090B14" stroke-width="6" stroke-linejoin="round"/>
+            <path d="M124 162 Q94 ${188 + scarfWave2} 62 ${190 + scarfWave1} Q90 ${202 + scarfWave2 * 0.5} 126 174 Z" fill="#EA580C" stroke="#090B14" stroke-width="5.5" stroke-linejoin="round"/>
+
+            <!-- Dynamic Action Stick Legs & Body -->
+            ${stickLine('M136 226 L116 262', '#F1F5F9', 9, 18)}
+            ${stickLine('M144 226 L166 262', '#F1F5F9', 9, 18)}
+            ${stickLine(leftArm, '#F1F5F9', 8.5, 17)}
+            ${stickLine(rightArm, '#F1F5F9', 8.5, 17)}
+            ${stickLine('M140 156 L140 228', '#F1F5F9', 11, 21)}
+
+            <!-- Scarf Wrap Collar -->
+            <path d="M114 152 Q140 166 166 152 L162 172 Q140 184 118 172 Z" fill="${scarfColor}" stroke="#090B14" stroke-width="6" stroke-linejoin="round"/>
+
+            <!-- Stylized Action Head (Dark ninja/shadow face with luminous eyes & crisp white rim) -->
+            <g transform="rotate(${headTilt.toFixed(1)} 140 148)">
+              <circle cx="140" cy="112" r="44" fill="#111827" stroke="#090B14" stroke-width="11"/>
+              <circle cx="140" cy="112" r="44" fill="#111827" stroke="#F1F5F9" stroke-width="5"/>
+
+              <!-- Headband stripe -->
+              <path d="M98 98 Q140 86 182 98" stroke="${scarfColor}" stroke-width="8" stroke-linecap="round" fill="none"/>
+
+              <!-- Glowing Stylized Eyes -->
+              ${mood === 'hype' ? `
+                <path d="M112 114 Q122 100 132 114" stroke="${eyeColor}" stroke-width="6.5" stroke-linecap="round" fill="none"/>
+                <path d="M148 114 Q158 100 168 114" stroke="${eyeColor}" stroke-width="6.5" stroke-linecap="round" fill="none"/>
+              ` : mood === 'salt' ? `
+                <path d="M110 105 L132 115 L114 119 Z" fill="${eyeColor}"/>
+                <path d="M170 105 L148 115 L166 119 Z" fill="${eyeColor}"/>
+              ` : blink ? `
+                <line x1="114" y1="112" x2="132" y2="112" stroke="${eyeColor}" stroke-width="4.5" stroke-linecap="round"/>
+                <line x1="148" y1="112" x2="166" y2="112" stroke="${eyeColor}" stroke-width="4.5" stroke-linecap="round"/>
+              ` : `
+                <path d="M112 108 Q123 103 132 112 Q122 119 112 114 Z" fill="${eyeColor}"/>
+                <path d="M168 108 Q157 103 148 112 Q158 119 168 114 Z" fill="${eyeColor}"/>
+              `}
+
+              <!-- Luminous Mouth -->
+              ${drawMouth(140, 134, '#F8FAFC')}
+            </g>
+          </g>
+        </svg>
+      `;
+    }
+
+    // Render Grid Cards
+    function buildGrid() {
+      const container = document.getElementById('view-grid');
+      container.innerHTML = CHARACTERS.map((c) => `
+        <article class="bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden flex flex-col">
+          <!-- Preview Stage -->
+          <div class="stage-bg stage-grid relative h-60 flex items-center justify-center p-4 overflow-hidden">
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/55 border border-white/15 text-xs font-bold text-white">
+              ${c.num}
+            </span>
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-xs font-bold text-slate-950" style="background:${c.accent}">
+              ${c.badge}
+            </span>
+            <div id="char-slot-${c.id}" class="w-48 h-48"></div>
+          </div>
+          <!-- Details -->
+          <div class="p-4 flex-1 flex flex-col justify-between gap-3">
+            <div>
+              <h2 class="text-base font-bold leading-snug">${c.name} <span class="text-xs font-medium text-[var(--muted-foreground)]">— ${c.subtitle}</span></h2>
+              <p class="text-xs text-[var(--muted-foreground)] mt-1.5 leading-relaxed">${c.vibe}</p>
+              <div class="mt-2.5 pt-2.5 border-t border-[var(--border)] text-xs">
+                <span class="font-semibold text-[var(--foreground)]">Cocok untuk: </span>
+                <span class="text-[var(--muted-foreground)]">${c.bestFor}</span>
+              </div>
+            </div>
+            <button data-try="${c.id}" class="try-reels-btn w-full py-2 px-3 rounded-lg border border-[var(--border)] text-xs font-semibold hover:border-[var(--primary)] transition text-center bg-[var(--background)]">
+              Coba ${c.name} di Layout Video 9:16 →
+            </button>
+          </div>
+        </article>
+      `).join('');
+
+      // Wire try-in-reels buttons
+      document.querySelectorAll('.try-reels-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.selectedChar = btn.dataset.try;
+          setView('reels');
+          syncReelsPicker();
+        });
+      });
+    }
+
+    function buildReelsPicker() {
+      const picker = document.getElementById('reels-char-picker');
+      picker.innerHTML = CHARACTERS.map((c) => `
+        <button data-pick="${c.id}" class="pick-btn px-3 py-2 rounded-lg border text-left transition btn-idle">
+          <div class="text-xs font-bold">${c.num}: ${c.name}</div>
+          <div class="text-xs opacity-75 truncate">${c.badge}</div>
+        </button>
+      `).join('');
+
+      document.querySelectorAll('.pick-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.selectedChar = btn.dataset.pick;
+          syncReelsPicker();
+        });
+      });
+      syncReelsPicker();
+    }
+
+    function syncReelsPicker() {
+      document.querySelectorAll('.pick-btn').forEach((btn) => {
+        const active = btn.dataset.pick === state.selectedChar;
+        btn.className = `pick-btn px-3 py-2 rounded-lg border text-left transition ${active ? 'btn-active' : 'btn-idle'}`;
+      });
+    }
+
+    function applyReelsPosition() {
+      const slot = document.getElementById('reels-char-slot');
+      const hook = document.getElementById('reels-hook-text');
+      if (state.position === 'top-center') {
+        slot.style.top = '8%';
+        slot.style.left = '50%';
+        slot.style.transform = 'translateX(-50%)';
+        slot.style.width = '155px';
+        slot.style.height = '155px';
+        slot.style.zIndex = '10';
+        hook.classList.add('hidden');
+      } else if (state.position === 'top-left') {
+        slot.style.top = '9%';
+        slot.style.left = '6%';
+        slot.style.transform = 'none';
+        slot.style.width = '132px';
+        slot.style.height = '132px';
+        slot.style.zIndex = '10';
+        hook.classList.remove('hidden');
+      } else {
+        // corner overlapping bottom-right of gameplay
+        slot.style.top = '45%';
+        slot.style.left = '60%';
+        slot.style.transform = 'none';
+        slot.style.width = '126px';
+        slot.style.height = '126px';
+        slot.style.zIndex = '20';
+        hook.classList.add('hidden');
+      }
+    }
+
+    function setView(view) {
+      state.view = view;
+      const grid = document.getElementById('view-grid');
+      const reels = document.getElementById('view-reels');
+      const tabGrid = document.getElementById('tab-grid');
+      const tabReels = document.getElementById('tab-reels');
+      if (view === 'grid') {
+        grid.classList.remove('hidden');
+        reels.classList.add('hidden');
+        reels.classList.remove('grid');
+        tabGrid.className = 'px-3 py-1.5 text-xs font-semibold rounded-md transition btn-active';
+        tabReels.className = 'px-3 py-1.5 text-xs font-semibold rounded-md transition text-[var(--muted-foreground)]';
+      } else {
+        grid.classList.add('hidden');
+        reels.classList.remove('hidden');
+        reels.classList.add('grid');
+        tabReels.className = 'px-3 py-1.5 text-xs font-semibold rounded-md transition btn-active';
+        tabGrid.className = 'px-3 py-1.5 text-xs font-semibold rounded-md transition text-[var(--muted-foreground)]';
+      }
+    }
+
+    // Event wiring
+    document.getElementById('tab-grid').addEventListener('click', () => setView('grid'));
+    document.getElementById('tab-reels').addEventListener('click', () => setView('reels'));
+
+    document.querySelectorAll('.mood-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.mood = btn.dataset.mood;
+        document.querySelectorAll('.mood-btn').forEach((b) => {
+          b.className = `mood-btn px-3 py-1.5 rounded-lg border text-xs font-semibold transition ${b.dataset.mood === state.mood ? 'btn-active' : 'btn-idle'}`;
+        });
+      });
+    });
+
+    document.querySelectorAll('.pos-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.position = btn.dataset.pos;
+        document.querySelectorAll('.pos-btn').forEach((b) => {
+          b.className = `pos-btn px-3 py-2 rounded-lg border text-xs font-semibold transition ${b.dataset.pos === state.position ? 'btn-active' : 'btn-idle'}`;
+        });
+        applyReelsPosition();
+      });
+    });
+
+    document.getElementById('toggle-lipsync').addEventListener('change', (e) => {
+      state.lipsync = e.target.checked;
+    });
+
+    // Animation loop (~24-30fps snappy cartoon cadence)
+    const VISEME_PATTERN = [1, 2, 3, 2, 1, 0, 2, 3, 1, 2, 0, 0, 1, 3, 2, 1];
+    let lastDraw = 0;
+
+    function animate(now) {
+      requestAnimationFrame(animate);
+      if (now - lastDraw < 45) return; // ~22fps crisp cartoon timing
+      lastDraw = now;
+
+      const t = now / 1000;
+      const blinkCycle = t % 3.4;
+      const blink = blinkCycle > 3.24;
+
+      const visemeIdx = Math.floor(t * 8.5) % VISEME_PATTERN.length;
+      const mouthOpen = state.lipsync ? VISEME_PATTERN[visemeIdx] : 0;
+
+      if (state.view === 'grid') {
+        CHARACTERS.forEach((c) => {
+          const el = document.getElementById(`char-slot-${c.id}`);
+          if (el) el.innerHTML = renderStickmanSVG(c.id, state.mood, t, mouthOpen, blink);
+        });
+      } else {
+        const slot = document.getElementById('reels-char-slot');
+        if (slot) slot.innerHTML = renderStickmanSVG(state.selectedChar, state.mood, t, mouthOpen, blink);
+
+        // Animate karaoke subtitle synced with talk
+        const lineIdx = Math.floor(t / 2.8) % SUBTITLE_LINES.length;
+        const words = SUBTITLE_LINES[lineIdx];
+        const wordIdx = Math.floor(((t % 2.8) / 2.8) * words.length);
+        const subEl = document.getElementById('reels-subtitle');
+        if (subEl) {
+          subEl.innerHTML = words.map((w, i) =>
+            `<span class="${i === wordIdx && state.lipsync ? 'text-amber-400' : 'text-white'}">${w}</span>`
+          ).join(' ');
+        }
+      }
+    }
+
+    buildGrid();
+    buildReelsPicker();
+    applyReelsPosition();
+    requestAnimationFrame(animate);
+  </script>
+</body>
+</html>

@@ -1,0 +1,627 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "maxGapSec": 0.35,
+  "trimmedSilenceSec": 4.884,
+  "durationSec": 44.286,
+  "wordCount": 123,
+  "text": "Bagaimana jika saldo rekening lo kelihatan melayang di atas kepala setiap orang?\n\nHari pertama, semua orang masih lihat-lihatan. Ada yang angkanya tujuh digit, ada yang tinggal puluhan ribu. Obrolan di kantor langsung berubah jadi canggung.\n\nMasuk hari ketiga, orang mulai dinilai dari angka di atas kepalanya. Yang saldonya besar dikelilingi teman baru, yang saldonya tipis mulai dijauhi. Bahkan undangan nongkrong pun ikut disaring.\n\nTapi ada sisi lain yang jarang dibahas. Gaya hidup pura-pura kaya nggak laku lagi. Cicilan buat gengsi mendadak kelihatan sia-sia, dan orang kaya beneran yang hidupnya sederhana akhirnya ketahuan.\n\nDunia yang jujur soal uang kedengarannya adil, tapi juga bisa jadi kejam, karena nilai seseorang dikecilkan jadi satu angka. Menurut lo, dunia kayak gitu bakal lebih jujur, atau malah makin kejam?",
+  "words": [
+    {
+      "word": "Bagaimana",
+      "start": 0.099,
+      "end": 0.641
+    },
+    {
+      "word": "jika",
+      "start": 0.641,
+      "end": 0.853
+    },
+    {
+      "word": "saldo",
+      "start": 0.853,
+      "end": 1.124
+    },
+    {
+      "word": "rekening",
+      "start": 1.125,
+      "end": 1.455
+    },
+    {
+      "word": "lo",
+      "start": 1.455,
+      "end": 1.561
+    },
+    {
+      "word": "kelihatan",
+      "start": 1.561,
+      "end": 1.915
+    },
+    {
+      "word": "melayang",
+      "start": 1.915,
+      "end": 2.28
+    },
+    {
+      "word": "di",
+      "start": 2.28,
+      "end": 2.339
+    },
+    {
+      "word": "atas",
+      "start": 2.339,
+      "end": 2.551
+    },
+    {
+      "word": "kepala",
+      "start": 2.551,
+      "end": 2.858
+    },
+    {
+      "word": "setiap",
+      "start": 2.858,
+      "end": 3.129
+    },
+    {
+      "word": "orang",
+      "start": 3.129,
+      "end": 3.518
+    },
+    {
+      "word": "Hari",
+      "start": 3.868,
+      "end": 4.092
+    },
+    {
+      "word": "pertama",
+      "start": 4.092,
+      "end": 4.717
+    },
+    {
+      "word": "semua",
+      "start": 4.964,
+      "end": 5.259
+    },
+    {
+      "word": "orang",
+      "start": 5.259,
+      "end": 5.436
+    },
+    {
+      "word": "masih",
+      "start": 5.436,
+      "end": 5.684
+    },
+    {
+      "word": "lihat-lihatan",
+      "start": 5.684,
+      "end": 6.497
+    },
+    {
+      "word": "Ada",
+      "start": 6.847,
+      "end": 7.083
+    },
+    {
+      "word": "yang",
+      "start": 7.083,
+      "end": 7.201
+    },
+    {
+      "word": "angkanya",
+      "start": 7.201,
+      "end": 7.508
+    },
+    {
+      "word": "tujuh",
+      "start": 7.508,
+      "end": 7.755
+    },
+    {
+      "word": "digit",
+      "start": 7.755,
+      "end": 8.263
+    },
+    {
+      "word": "ada",
+      "start": 8.498,
+      "end": 8.687
+    },
+    {
+      "word": "yang",
+      "start": 8.687,
+      "end": 8.829
+    },
+    {
+      "word": "tinggal",
+      "start": 8.829,
+      "end": 9.088
+    },
+    {
+      "word": "puluhan",
+      "start": 9.088,
+      "end": 9.395
+    },
+    {
+      "word": "ribu",
+      "start": 9.395,
+      "end": 9.831
+    },
+    {
+      "word": "Obrolan",
+      "start": 10.181,
+      "end": 10.594
+    },
+    {
+      "word": "di",
+      "start": 10.594,
+      "end": 10.665
+    },
+    {
+      "word": "kantor",
+      "start": 10.665,
+      "end": 11.018
+    },
+    {
+      "word": "langsung",
+      "start": 11.018,
+      "end": 11.337
+    },
+    {
+      "word": "berubah",
+      "start": 11.337,
+      "end": 11.667
+    },
+    {
+      "word": "jadi",
+      "start": 11.667,
+      "end": 11.879
+    },
+    {
+      "word": "canggung",
+      "start": 11.879,
+      "end": 12.433
+    },
+    {
+      "word": "Masuk",
+      "start": 12.783,
+      "end": 13.078
+    },
+    {
+      "word": "hari",
+      "start": 13.078,
+      "end": 13.22
+    },
+    {
+      "word": "ketiga",
+      "start": 13.22,
+      "end": 13.809
+    },
+    {
+      "word": "orang",
+      "start": 14.081,
+      "end": 14.281
+    },
+    {
+      "word": "mulai",
+      "start": 14.281,
+      "end": 14.482
+    },
+    {
+      "word": "dinilai",
+      "start": 14.482,
+      "end": 14.847
+    },
+    {
+      "word": "dari",
+      "start": 14.847,
+      "end": 15.012
+    },
+    {
+      "word": "angka",
+      "start": 15.012,
+      "end": 15.319
+    },
+    {
+      "word": "di",
+      "start": 15.319,
+      "end": 15.401
+    },
+    {
+      "word": "atas",
+      "start": 15.401,
+      "end": 15.614
+    },
+    {
+      "word": "kepalanya",
+      "start": 15.614,
+      "end": 16.239
+    },
+    {
+      "word": "Yang",
+      "start": 16.589,
+      "end": 16.754
+    },
+    {
+      "word": "saldonya",
+      "start": 16.754,
+      "end": 17.191
+    },
+    {
+      "word": "besar",
+      "start": 17.191,
+      "end": 17.474
+    },
+    {
+      "word": "dikelilingi",
+      "start": 17.474,
+      "end": 17.91
+    },
+    {
+      "word": "teman",
+      "start": 17.91,
+      "end": 18.146
+    },
+    {
+      "word": "baru",
+      "start": 18.146,
+      "end": 18.582
+    },
+    {
+      "word": "yang",
+      "start": 18.842,
+      "end": 19.007
+    },
+    {
+      "word": "saldonya",
+      "start": 19.007,
+      "end": 19.443
+    },
+    {
+      "word": "tipis",
+      "start": 19.443,
+      "end": 19.785
+    },
+    {
+      "word": "mulai",
+      "start": 19.785,
+      "end": 19.985
+    },
+    {
+      "word": "dijauhi",
+      "start": 19.985,
+      "end": 20.634
+    },
+    {
+      "word": "Bahkan",
+      "start": 20.984,
+      "end": 21.385
+    },
+    {
+      "word": "undangan",
+      "start": 21.385,
+      "end": 21.715
+    },
+    {
+      "word": "nongkrong",
+      "start": 21.715,
+      "end": 22.01
+    },
+    {
+      "word": "pun",
+      "start": 22.01,
+      "end": 22.187
+    },
+    {
+      "word": "ikut",
+      "start": 22.187,
+      "end": 22.423
+    },
+    {
+      "word": "disaring",
+      "start": 22.423,
+      "end": 23.024
+    },
+    {
+      "word": "Tapi",
+      "start": 23.374,
+      "end": 23.668
+    },
+    {
+      "word": "ada",
+      "start": 23.669,
+      "end": 23.834
+    },
+    {
+      "word": "sisi",
+      "start": 23.834,
+      "end": 24.069
+    },
+    {
+      "word": "lain",
+      "start": 24.069,
+      "end": 24.317
+    },
+    {
+      "word": "yang",
+      "start": 24.317,
+      "end": 24.459
+    },
+    {
+      "word": "jarang",
+      "start": 24.459,
+      "end": 24.718
+    },
+    {
+      "word": "dibahas",
+      "start": 24.718,
+      "end": 25.355
+    },
+    {
+      "word": "Gaya",
+      "start": 25.705,
+      "end": 26.023
+    },
+    {
+      "word": "hidup",
+      "start": 26.023,
+      "end": 26.259
+    },
+    {
+      "word": "pura-pura",
+      "start": 26.259,
+      "end": 26.601
+    },
+    {
+      "word": "kaya",
+      "start": 26.601,
+      "end": 26.86
+    },
+    {
+      "word": "nggak",
+      "start": 26.86,
+      "end": 27.002
+    },
+    {
+      "word": "laku",
+      "start": 27.002,
+      "end": 27.179
+    },
+    {
+      "word": "lagi",
+      "start": 27.179,
+      "end": 27.639
+    },
+    {
+      "word": "Cicilan",
+      "start": 27.989,
+      "end": 28.331
+    },
+    {
+      "word": "buat",
+      "start": 28.331,
+      "end": 28.485
+    },
+    {
+      "word": "gengsi",
+      "start": 28.485,
+      "end": 28.815
+    },
+    {
+      "word": "mendadak",
+      "start": 28.815,
+      "end": 29.121
+    },
+    {
+      "word": "kelihatan",
+      "start": 29.121,
+      "end": 29.463
+    },
+    {
+      "word": "sia-sia",
+      "start": 29.463,
+      "end": 30.088
+    },
+    {
+      "word": "dan",
+      "start": 30.36,
+      "end": 30.548
+    },
+    {
+      "word": "orang",
+      "start": 30.548,
+      "end": 30.737
+    },
+    {
+      "word": "kaya",
+      "start": 30.737,
+      "end": 30.914
+    },
+    {
+      "word": "beneran",
+      "start": 30.914,
+      "end": 31.22
+    },
+    {
+      "word": "yang",
+      "start": 31.22,
+      "end": 31.338
+    },
+    {
+      "word": "hidupnya",
+      "start": 31.338,
+      "end": 31.739
+    },
+    {
+      "word": "sederhana",
+      "start": 31.739,
+      "end": 32.187
+    },
+    {
+      "word": "akhirnya",
+      "start": 32.187,
+      "end": 32.541
+    },
+    {
+      "word": "ketahuan",
+      "start": 32.541,
+      "end": 33.178
+    },
+    {
+      "word": "Dunia",
+      "start": 33.528,
+      "end": 33.834
+    },
+    {
+      "word": "yang",
+      "start": 33.835,
+      "end": 33.988
+    },
+    {
+      "word": "jujur",
+      "start": 33.988,
+      "end": 34.33
+    },
+    {
+      "word": "soal",
+      "start": 34.33,
+      "end": 34.566
+    },
+    {
+      "word": "uang",
+      "start": 34.566,
+      "end": 34.766
+    },
+    {
+      "word": "kedengarannya",
+      "start": 34.766,
+      "end": 35.214
+    },
+    {
+      "word": "adil",
+      "start": 35.214,
+      "end": 35.721
+    },
+    {
+      "word": "tapi",
+      "start": 35.969,
+      "end": 36.205
+    },
+    {
+      "word": "juga",
+      "start": 36.205,
+      "end": 36.429
+    },
+    {
+      "word": "bisa",
+      "start": 36.429,
+      "end": 36.617
+    },
+    {
+      "word": "jadi",
+      "start": 36.618,
+      "end": 36.783
+    },
+    {
+      "word": "kejam",
+      "start": 36.783,
+      "end": 37.278
+    },
+    {
+      "word": "karena",
+      "start": 37.526,
+      "end": 37.773
+    },
+    {
+      "word": "nilai",
+      "start": 37.773,
+      "end": 37.997
+    },
+    {
+      "word": "seseorang",
+      "start": 37.997,
+      "end": 38.386
+    },
+    {
+      "word": "dikecilkan",
+      "start": 38.386,
+      "end": 38.905
+    },
+    {
+      "word": "jadi",
+      "start": 38.905,
+      "end": 39.094
+    },
+    {
+      "word": "satu",
+      "start": 39.094,
+      "end": 39.318
+    },
+    {
+      "word": "angka",
+      "start": 39.318,
+      "end": 39.801
+    },
+    {
+      "word": "Menurut",
+      "start": 40.151,
+      "end": 40.482
+    },
+    {
+      "word": "lo",
+      "start": 40.482,
+      "end": 40.824
+    },
+    {
+      "word": "dunia",
+      "start": 41.083,
+      "end": 41.413
+    },
+    {
+      "word": "kayak",
+      "start": 41.413,
+      "end": 41.602
+    },
+    {
+      "word": "gitu",
+      "start": 41.602,
+      "end": 41.802
+    },
+    {
+      "word": "bakal",
+      "start": 41.802,
+      "end": 42.026
+    },
+    {
+      "word": "lebih",
+      "start": 42.026,
+      "end": 42.191
+    },
+    {
+      "word": "jujur",
+      "start": 42.191,
+      "end": 42.699
+    },
+    {
+      "word": "atau",
+      "start": 42.899,
+      "end": 43.123
+    },
+    {
+      "word": "malah",
+      "start": 43.123,
+      "end": 43.324
+    },
+    {
+      "word": "makin",
+      "start": 43.324,
+      "end": 43.536
+    },
+    {
+      "word": "kejam",
+      "start": 43.536,
+      "end": 43.984
+    }
+  ]
+}
